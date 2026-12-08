@@ -1,0 +1,53 @@
+/* Chip — semantic/layout tokens only */
+.ds-chip {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--spacing) * 2.5) calc(var(--spacing) * 5);
+  border: 1px solid var(--color-border);
+  border-radius: calc(var(--spacing) * 13);
+  background-color: var(--color-surface);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+}
+
+/* Hover state */
+.ds-chip:hover:not(:disabled):not(.ds-chip--selected),
+.ds-chip--hover:not(:disabled) {
+  border-color: var(--color-text);
+}
+
+/* Pressed state */
+.ds-chip:active:not(:disabled):not(.ds-chip--selected),
+.ds-chip--pressed:not(:disabled) {
+  border-color: var(--color-text);
+  transform: scale(0.95);
+}
+
+/* Focus state */
+.ds-chip:focus-visible,
+.ds-chip--focus {
+  outline: none;
+  border-color: var(--color-text);
+  box-shadow: 0 0 0 calc(var(--spacing) * 0.5) var(--color-surface), 0 0 0 calc(var(--spacing) * 1) var(--color-text);
+}
+
+/* Selected state */
+.ds-chip--selected {
+  background-color: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-bg);
+}
+
+/* Disabled state */
+.ds-chip--disabled,
+.ds-chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

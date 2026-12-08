@@ -1,0 +1,15 @@
+/* CalloutIcon — minimal styles for positioning */
+.ds-callout-icon {
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ds-callout-icon svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}

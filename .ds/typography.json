@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "$comment": "학생 승인 글자 계획의 선택. 원시값은 Figma 원본에서 재검증함. AI 직접 수정 금지.",
+  "typography_hash": "1ba8b08b97ef5f58bb721b550d40ee0ca58005c9fa3ff4e2858b548da55c32c5",
+  "base_hash": "0bbe81e2de29142dbda4ea833da4fd3e452fc54203abd0f1c05b2b1e36273fac",
+  "plan_hash": "90b1dc22645acc2d985c5a6827df201a354fe92d78aa3373a576181d2f0006fb",
+  "revision": 1,
+  "source_url": "https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=245-3518",
+  "selections": [
+    {
+      "token": "--font-sans",
+      "style": "Body Copy/14pt Regular",
+      "field": "family",
+      "raw": "SF Pro",
+      "confirmation": "-",
+      "reason": "System font → SF Pro"
+    }
+  ]
+}

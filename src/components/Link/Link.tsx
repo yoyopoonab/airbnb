@@ -3,16 +3,13 @@ import type { AnchorHTMLAttributes, ReactNode } from "react";
 import "./Link.css";
 import { useText } from "../../lib/i18n";
 
-export type LinkVariant = "default" | "inline";
-export type LinkSize = "sm" | "md";
+export type LinkVariant = "subtle" | "legal" | "pill";
 
 export interface LinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
-  /** Figma: Variant — `inline` is a link inside a sentence (always underlined). */
+  /** Figma: Type — `subtle` is black text, `legal` is blue underlined text, `pill` is button-style */
   variant?: LinkVariant;
-  /** Figma: Size */
-  size?: LinkSize;
-  /** Figma: Disabled — removes `href` so the link does not go anywhere. */
-  disabled?: boolean;
+  /** Figma: Icon — shows right arrow after text */
+  hasIcon?: boolean;
   /** Figma: External — opens in a new window and tells screen readers that it does. */
   external?: boolean;
   children?: ReactNode;
@@ -20,20 +17,17 @@ export interface LinkProps extends AnchorHTMLAttributes<HTMLAnchorElement> {
 
 /**
  * A text link. Use it only to go to another page — to run an action, use Button.
- *
- * When disabled, it removes `href` and adds `aria-disabled`. `<a>` has no disabled attribute, so
- * changing only the class would still take you to the page when clicked.
+ * Focus state shows a border around the text (via :focus-visible).
  */
 export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link(
-  { variant = "default", size = "md", disabled = false, external = false, className, children, href, target, rel, ...rest },
+  { variant = "subtle", hasIcon = false, external = false, className, children, href, target, rel, ...rest },
   ref,
 ) {
   const t = useText();
   const classes = [
     "ds-link",
     `ds-link--${variant}`,
-    `ds-link--${size}`,
-    disabled && "ds-link--disabled",
+    hasIcon && "ds-link--has-icon",
     external && "ds-link--external",
     className,
   ]
@@ -45,14 +39,17 @@ export const Link = forwardRef<HTMLAnchorElement, LinkProps>(function Link(
       ref={ref}
       className={classes}
       data-testid="ds-link"
-      href={disabled ? undefined : href}
-      role={disabled ? "link" : undefined}
-      aria-disabled={disabled || undefined}
+      href={href}
       target={external ? (target ?? "_blank") : target}
       rel={external ? (rel ?? "noopener noreferrer") : rel}
       {...rest}
     >
       {children}
+      {hasIcon && (
+        <svg className="ds-link__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden focusable="false">
+          <path d="M6 12L10 8L6 4" stroke="currentColor" strokeWidth="1.33333" strokeLinecap="round" strokeLinejoin="round" />
+        </svg>
+      )}
       {external ? (
         <>
           <svg className="ds-link__external" viewBox="0 0 16 16" width="12" height="12" aria-hidden focusable="false">

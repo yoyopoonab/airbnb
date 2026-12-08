@@ -1,0 +1,112 @@
+/* Callout — semantic/layout tokens only */
+.ds-callout {
+  background-color: var(--color-surface-raised);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: calc(var(--spacing) * 6);
+  display: flex;
+  gap: calc(var(--spacing) * 2);
+  align-items: flex-start;
+}
+
+/* Property Highlight variant */
+.ds-callout--property-highlight {
+  width: calc(var(--spacing) * 87);
+  min-height: calc(var(--spacing) * 21);
+}
+
+.ds-callout--property-highlight .ds-callout__content {
+  flex: 1;
+}
+
+.ds-callout--property-highlight .ds-callout__text {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  color: var(--color-text);
+}
+
+.ds-callout--property-highlight .ds-callout__text-bold {
+  font-weight: var(--font-weight-bold);
+}
+
+.ds-callout--property-highlight .ds-callout__icon {
+  flex-shrink: 0;
+  width: calc(var(--spacing) * 8);
+  height: calc(var(--spacing) * 8);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Cancelation variant */
+.ds-callout--cancelation {
+  width: calc(var(--spacing) * 90);
+  min-height: calc(var(--spacing) * 41);
+  flex-direction: column;
+  gap: calc(var(--spacing) * 6);
+}
+
+.ds-callout--cancelation .ds-callout__title {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-title);
+  font-weight: var(--font-weight-bold);
+  line-height: 100%;
+  color: var(--color-text);
+}
+
+.ds-callout--cancelation .ds-callout__details {
+  display: flex;
+  gap: calc(var(--spacing) * 4);
+  align-items: flex-start;
+}
+
+.ds-callout--cancelation .ds-callout__image {
+  flex-shrink: 0;
+  width: calc(var(--spacing) * 27);
+  height: calc(var(--spacing) * 18);
+  background-color: var(--color-border);
+  border-radius: var(--radius-lg);
+}
+
+.ds-callout--cancelation .ds-callout__info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.ds-callout--cancelation .ds-callout__status {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-bold);
+  line-height: 100%;
+  color: var(--color-danger);
+}
+
+.ds-callout--cancelation .ds-callout__info-text {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+  color: var(--color-text);
+}
+
+.ds-callout--cancelation .ds-callout__property-name {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-bold);
+  line-height: 100%;
+}
+
+.ds-callout--cancelation .ds-callout__reservation-code {
+  margin: 0;
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+}

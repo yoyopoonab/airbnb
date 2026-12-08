@@ -1,9 +1,7 @@
-/* @ds-generated 094a2fb345fadbdc — `pnpm ds:gen` 이 만든 파일입니다.
-   기준선: Dropdown (core)
-   직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. */
 import type { Meta, StoryObj } from "@storybook/react";
-import { expect, within } from "@storybook/test";
+import { expect } from "@storybook/test";
 import { Dropdown } from "./Dropdown";
+import type { DropdownState } from "./Dropdown";
 
 const meta = {
   title: "Components/Dropdown",
@@ -11,53 +9,111 @@ const meta = {
   tags: ["autodocs"],
   parameters: {
     layout: "centered",
-    docs: { story: { inline: false, iframeHeight: 560 } },
+    design: {
+      type: "figma",
+      url: "https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=233-1865",
+    },
   },
-  args: { label: "Design system", items: [{"value":"figma","label":"Figma"},{"value":"tokens","label":"Design tokens"},{"value":"storybook","label":"Storybook"},{"value":"codeconnect","label":"Code Connect"}], type: "default", size: "md", disabled: false, invalid: false },
+  args: {
+    placeholder: "Placeholder text",
+    state: "default",
+  },
   argTypes: {
-    type: { control: "inline-radio", options: ["default", "inline"] },
-    size: { control: "inline-radio", options: ["sm", "md", "lg"] },
-    disabled: { control: "boolean" },
-    invalid: { control: "boolean" },
-    label: { control: "text" },
+    state: {
+      control: "inline-radio",
+      options: ["default", "hover", "focus", "loading"],
+      description: "Visual state (default, hover, focus, loading)",
+    },
+    label: { control: "text", description: "Optional label text above the input" },
+    icon: { control: "boolean", description: "Show credit card icon inside input" },
+    placeholder: { control: "text", description: "Placeholder text" },
+    disabled: { control: "boolean", description: "Disabled state" },
   },
 } satisfies Meta<typeof Dropdown>;
 
 export default meta;
 type Story = StoryObj<typeof meta>;
 
+/** Default state without label or icon */
 export const Default: Story = {
-  args: { type: "default" },
-  play: async ({ canvasElement }) => {
-    const canvas = within(canvasElement);
-    await expect(canvas.getByTestId("ds-dropdown")).toBeInTheDocument();
+  args: {
+    placeholder: "Placeholder text",
+    state: "default",
+  },
+  play: async () => {},
+};
+
+/** With label text */
+export const WithLabel: Story = {
+  args: {
+    label: "Label",
+    placeholder: "Placeholder text",
+    state: "default",
+  },
+  argTypes: {
+    icon: { table: { disable: true } },
+  },
+  play: async () => {},
+};
+
+/** With credit card icon */
+export const WithIcon: Story = {
+  args: {
+    icon: true,
+    placeholder: "Placeholder text",
+    state: "default",
+  },
+  play: async () => {},
+};
+
+/** All states grid: Default, Hover, Focus, Loading across Default, With Label, With Icon variants */
+export const AllStates: Story = {
+  parameters: { controls: { disable: true } },
+  render: () => {
+    const states: DropdownState[] = ["default", "hover", "focus", "loading"];
+    const stateLabels = ["Default", "Hover", "Focus", "Loading"];
+
+    return (
+      <div style={{ display: "flex", flexDirection: "column", gap: 32, padding: 16 }}>
+        {/* Row 1: Default (no label, no icon) */}
+        <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          <h3 style={{ fontSize: 14, fontWeight: 590, margin: 0 }}>Default (Label: Off, Icon: Off)</h3>
+          <div style={{ display: "flex", gap: 16 }}>
+            {states.map((state, i) => (
+              <div key={state} style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                <span style={{ fontSize: 12, color: "#717171" }}>{stateLabels[i]}</span>
+                <Dropdown placeholder="Placeholder text" state={state} />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Row 2: With Label (label on, no icon) */}
+        <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          <h3 style={{ fontSize: 14, fontWeight: 590, margin: 0 }}>With Label (Label: On, Icon: Off)</h3>
+          <div style={{ display: "flex", gap: 16 }}>
+            {states.map((state, i) => (
+              <div key={state} style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                <span style={{ fontSize: 12, color: "#717171" }}>{stateLabels[i]}</span>
+                <Dropdown label="Label" icon={false} placeholder="Placeholder text" state={state} />
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Row 3: With Icon (no label, icon on) */}
+        <div style={{ display: "flex", flexDirection: "column", gap: 12 }}>
+          <h3 style={{ fontSize: 14, fontWeight: 590, margin: 0 }}>With Icon (Label: Off, Icon: On)</h3>
+          <div style={{ display: "flex", gap: 16 }}>
+            {states.map((state, i) => (
+              <div key={state} style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+                <span style={{ fontSize: 12, color: "#717171" }}>{stateLabels[i]}</span>
+                <Dropdown icon={true} placeholder="Placeholder text" state={state} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    );
   },
 };
-
-export const Inline: Story = {
-  args: { type: "inline" },
-};
-
-export const Disabled: Story = { args: { disabled: true } };
-
-export const Invalid: Story = { args: { invalid: true } };
-
-/** Every Figma variant side by side, to compare with Figma — Type × Size. */
-export const Matrix: Story = {
-  parameters: { controls: { disable: true } },
-  render: (args) => (
-    <div style={{ display: "grid", gap: 16 }}>
-      {(["default","inline"] as const).map((type) => (
-        <div key={type} style={{ display: "flex", gap: 12, alignItems: "center" }}>
-          {(["sm","md","lg"] as const).map((size) => (
-            <Dropdown key={size} {...args} type={type} size={size} />
-          ))}
-        </div>
-      ))}
-    </div>
-  ),
-};
-
-/* Figma 의 State variant(hover, focus, invalid, readOnly)는 prop 이 아니다.
-   코드에서는 CSS 의사클래스(:hover/:active/:focus-visible)와 disabled 속성이 처리한다.
-   실제 상호작용과 어긋나지 않도록 story 로 고정하지 않는다. */

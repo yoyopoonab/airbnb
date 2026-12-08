@@ -1,0 +1,1372 @@
+<frame id="1362:4321" name="Group 3" x="5576" y="1955" width="2920" height="4112.6669921875">
+  <frame id="1326:4032" name="Html → Body" x="5576" y="1955" width="1440" height="4112.6669921875">
+    <frame id="1326:4033" name="Header - 1. HEADER &amp; SEARCH" x="0" y="0" width="1440" height="319">
+      <frame id="1326:4034" name="Container" x="0" y="0" width="1440" height="80">
+        <frame id="1326:4035" name="Link - Airbnb home" x="80" y="24" width="102" height="32">
+          <rounded-rectangle id="1335:6304" name="Airbnb_Logo_Bélo 2" x="0" y="0" width="102" height="32" />
+        </frame>
+        <frame id="1326:4040" name="Nav - Primary navigation" x="492.9549865722656" y="31" width="378.70001220703125" height="18">
+          <frame id="1326:4041" name="Link" x="0" y="0" width="60" height="18">
+            <text id="1326:4042" name="Discover" x="0" y="0" width="60" height="18" />
+          </frame>
+          <frame id="1326:4043" name="Link" x="92" y="0" width="49" height="18">
+            <text id="1326:4044" name="Review" x="0" y="0" width="49" height="18" />
+          </frame>
+          <frame id="1326:4045" name="Link" x="173" y="0" width="80" height="18">
+            <text id="1326:4046" name="Plan with AI" x="0" y="0" width="80" height="18" />
+          </frame>
+          <frame id="1326:4047" name="Link" x="285" y="0" width="93.69999694824219" height="18">
+            <text id="1326:4048" name="Text" x="0" y="0" width="93.69999694824219" height="18" />
+          </frame>
+        </frame>
+        <frame id="1326:4049" name="Right Currency &amp; Sign in Pill" x="1182.6099853515625" y="21" width="177.38999938964844" height="38">
+          <frame id="1326:4050" name="Button" x="0" y="2" width="75.52999877929688" height="34">
+            <frame id="1326:4051" name="Container" x="12" y="9" width="16" height="16">
+              <vector id="1326:4052" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+            <frame id="1326:4053" name="Container" x="34" y="8" width="29.530000686645508" height="18">
+              <text id="1326:4054" name="Text" x="0" y="0" width="29.530000686645508" height="18" />
+            </frame>
+          </frame>
+          <frame id="1326:4055" name="Link" x="91.52999877929688" y="0" width="85.86000061035156" height="38">
+            <frame id="1326:4056" name="Container" x="20" y="10" width="45.86000061035156" height="18">
+              <text id="1326:4057" name="Text" x="0" y="0" width="45.86000061035156" height="18" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4058" name="Centered &quot;Where to?&quot; + Category Tabs + Prominent Search Pill" x="0" y="80" width="1440" height="238">
+        <text id="1326:4059" name="Heading 2 → Where to?" x="613.3599853515625" y="24" width="213.27999877929688" height="52" />
+        <instance id="1357:4056" name="Category Tabs" x="447.2099914550781" y="96" width="545.5800170898438" height="27" />
+        <instance id="1328:4978" name="Navigation" x="348.5" y="143" width="743" height="63" />
+      </frame>
+    </frame>
+    <frame id="1326:4112" name="Main" x="0" y="319.0001220703125" width="1440" height="3489.666748046875">
+      <frame id="1326:4113" name="Section - 2. IMMERSIVE HERO SECTION" x="0" y="32" width="1440" height="460">
+        <frame id="1326:4114" name="Overlay+Border+Shadow" x="80" y="0" width="1280" height="460">
+          <rounded-rectangle id="1326:4115" name="Gradient" x="1" y="1" width="1278" height="458" />
+          <frame id="1326:4116" name="Container" x="1" y="1" width="576" height="458">
+            <frame id="1326:4117" name="Background:align-flex-start" x="48" y="112" width="480" height="24">
+              <frame id="1326:4118" name="Background" x="0" y="0" width="137.80999755859375" height="24">
+                <text id="1326:4119" name="Text" x="12" y="4" width="113.80999755859375" height="16" />
+              </frame>
+            </frame>
+            <frame id="1326:4120" name="Heading 1" x="48" y="156" width="480" height="52">
+              <text id="1326:4121" name="Plan your kind of trip" x="0" y="0" width="480" height="52" />
+            </frame>
+            <frame id="1326:4122" name="Container" x="48" y="228" width="480" height="48">
+              <text id="1326:4123" name="Get custom stays and local picks tailored to how you travel— from quiet cedar villas to sunlit coastal retreats." x="0" y="0" width="480" height="48" />
+            </frame>
+            <frame id="1326:4124" name="Container" x="48" y="296" width="480" height="50">
+              <frame id="1326:4125" name="Link" x="0" y="4" width="193.05999755859375" height="46">
+                <frame id="1326:4126" name="Container" x="24" y="15" width="16" height="16">
+                  <vector id="1326:4127" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+                <text id="1326:4128" name="Text" x="48" y="14" width="121.05999755859375" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4129" name="Section - 3. FEATURED HIGHLIGHTS (Two Side-by-Side Editorial Cards)" x="0" y="548" width="1440" height="162">
+        <frame id="1326:4130" name="Container" x="80" y="0" width="1280" height="162">
+          <frame id="1326:4131" name="Article" x="0" y="0" width="628" height="162">
+            <frame id="1326:4132" name="Parisian loft stay" x="17" y="17" width="160" height="128" />
+            <frame id="1326:4133" name="Container" x="197" y="37" width="414" height="88">
+              <frame id="1326:4134" name="Container" x="0" y="0" width="414" height="16">
+                <text id="1326:4135" name="CITY GUIDE · PARIS" x="0" y="0" width="414" height="16" />
+              </frame>
+              <frame id="1326:4136" name="Heading 2" x="0" y="24" width="414" height="26">
+                <text id="1326:4137" name="Where the best Paris hosts stay" x="0" y="0" width="414" height="26" />
+              </frame>
+              <frame id="1326:4138" name="Container" x="0" y="58" width="414" height="30">
+                <frame id="1326:4139" name="Link" x="0" y="0" width="92.44000244140625" height="30">
+                  <text id="1326:4140" name="Text" x="17" y="7" width="58.439998626708984" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1326:4141" name="Article" x="652" y="0" width="628" height="162">
+            <frame id="1326:4142" name="Kyoto cedar machiya interior" x="17" y="17" width="160" height="128" />
+            <frame id="1326:4143" name="Container" x="197" y="37" width="414" height="88">
+              <frame id="1326:4144" name="Container" x="0" y="0" width="414" height="16">
+                <text id="1326:4145" name="DESIGN EDIT · KYOTO" x="0" y="0" width="414" height="16" />
+              </frame>
+              <frame id="1326:4146" name="Heading 2" x="0" y="24" width="414" height="26">
+                <text id="1326:4147" name="Inside Kyoto&#39;s quiet cedar machiyas" x="0" y="0" width="414" height="26" />
+              </frame>
+              <frame id="1326:4148" name="Container" x="0" y="58" width="414" height="30">
+                <frame id="1326:4149" name="Link" x="0" y="0" width="92.44000244140625" height="30">
+                  <text id="1326:4150" name="Text" x="17" y="7" width="58.439998626708984" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4151" name="Section - 4. CATEGORY / REGION ROW (World, Europe, Asia, South Pacific)" x="0" y="766" width="1440" height="302.5">
+        <frame id="1326:4152" name="Container" x="80" y="0" width="1280" height="56">
+          <frame id="1326:4153" name="Container" x="0" y="0" width="492.2200012207031" height="56">
+            <frame id="1326:4154" name="Heading 2" x="0" y="0" width="492.2200012207031" height="32">
+              <text id="1326:4155" name="Text" x="0" y="0" width="492.2200012207031" height="32" />
+            </frame>
+            <frame id="1326:4156" name="Container" x="0" y="36" width="492.2200012207031" height="20">
+              <text id="1326:4157" name="Text" x="0" y="0" width="388.45001220703125" height="20" />
+            </frame>
+          </frame>
+          <frame id="1326:4158" name="Button - Scroll regions right" x="1244" y="20" width="36" height="36">
+            <frame id="1326:4159" name="Container" x="10" y="10" width="16" height="16">
+              <vector id="1326:4160" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1326:4161" name="Container" x="80" y="76" width="1280" height="226.5">
+          <frame id="1326:4162" name="Link" x="0" y="0" width="302" height="226.5">
+            <frame id="1326:4163" name="World coastal stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4164" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4165" name="Container" x="17" y="177.5" width="73.55999755859375" height="32">
+              <text id="1326:4166" name="Text" x="0" y="0" width="73.55999755859375" height="32" />
+            </frame>
+          </frame>
+          <frame id="1326:4167" name="Link" x="326" y="0" width="302" height="226.5">
+            <frame id="1326:4168" name="Europe stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4169" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4170" name="Container" x="17" y="177.5" width="87.36000061035156" height="32">
+              <text id="1326:4171" name="Text" x="0" y="0" width="87.36000061035156" height="32" />
+            </frame>
+          </frame>
+          <frame id="1326:4172" name="Link" x="652" y="0" width="302" height="226.5">
+            <frame id="1326:4173" name="Asia stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4174" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4175" name="Container" x="17" y="177.5" width="53.75" height="32">
+              <text id="1326:4176" name="Text" x="0" y="0" width="53.75" height="32" />
+            </frame>
+          </frame>
+          <frame id="1326:4177" name="Link" x="978" y="0" width="302" height="226.5">
+            <frame id="1326:4178" name="Americas stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4179" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4180" name="Container" x="17" y="177.5" width="117.61000061035156" height="32">
+              <text id="1326:4181" name="Text" x="0" y="0" width="117.61000061035156" height="32" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4182" name="Section - 5. RECENTLY VIEWED (Horizontal 4-card row with left/right arrows)" x="0" y="1124.5" width="1440" height="387">
+        <frame id="1326:4183" name="Container" x="80" y="0" width="1280" height="36">
+          <frame id="1326:4184" name="Heading 2" x="0" y="2" width="202.86000061035156" height="32">
+            <text id="1326:4185" name="Text" x="0" y="0" width="202.86000061035156" height="32" />
+          </frame>
+          <frame id="1326:4186" name="Container" x="1200" y="0" width="80" height="36">
+            <frame id="1326:4187" name="Button - Previous recently viewed" x="0" y="0" width="36" height="36">
+              <frame id="1326:4188" name="Container" x="10" y="10" width="16" height="16">
+                <vector id="1326:4189" name="Icon" x="0" y="0" width="16" height="16" />
+              </frame>
+            </frame>
+            <frame id="1326:4190" name="Button - Next recently viewed" x="44" y="0" width="36" height="36">
+              <frame id="1326:4191" name="Container" x="10" y="10" width="16" height="16">
+                <vector id="1326:4192" name="Icon" x="0" y="0" width="16" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1326:4193" name="Container" x="80" y="56" width="1280" height="331">
+          <frame id="1326:4194" name="Article" x="0" y="0" width="302" height="331">
+            <frame id="1326:4195" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1326:4196" name="Link → Kyoto Cedar Villa" x="0" y="0" width="300" height="225" />
+              <frame id="1326:4197" name="Button - Save Kyoto Cedar Villa" x="256" y="12" width="32" height="32">
+                <frame id="1326:4198" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4199" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4200" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1326:4201" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1326:4202" name="Heading 3" x="0" y="0" width="132.9499969482422" height="22">
+                  <text id="1326:4203" name="Text" x="0" y="0" width="132.9499969482422" height="22" />
+                </frame>
+                <frame id="1326:4204" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1326:4205" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1326:4206" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1326:4207" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4208" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1326:4209" name="Higashiyama, Kyoto" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1326:4210" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1326:4211" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1326:4212" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1326:4213" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1326:4214" name="Article" x="326" y="0" width="302" height="331">
+            <frame id="1326:4215" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1326:4216" name="Link → Cotswolds Stone Cottage" x="0" y="0" width="300" height="225" />
+              <frame id="1326:4217" name="Button - Save Cotswolds Stone Cottage" x="256" y="12" width="32" height="32">
+                <frame id="1326:4218" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4219" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4220" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1326:4221" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1326:4222" name="Heading 3" x="0" y="0" width="196.13999938964844" height="22">
+                  <text id="1326:4223" name="Text" x="0" y="0" width="196.13999938964844" height="22" />
+                </frame>
+                <frame id="1326:4224" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1326:4225" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1326:4226" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1326:4227" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4228" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1326:4229" name="Bibury, UK" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1326:4230" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1326:4231" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1326:4232" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1326:4233" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1326:4234" name="Article" x="652" y="0" width="302" height="331">
+            <frame id="1326:4235" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1326:4236" name="Link → Nordic Glass Cabin" x="0" y="0" width="300" height="225" />
+              <frame id="1326:4237" name="Button - Save Nordic Glass Cabin" x="256" y="12" width="32" height="32">
+                <frame id="1326:4238" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4239" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4240" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1326:4241" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1326:4242" name="Heading 3" x="0" y="0" width="147.3300018310547" height="22">
+                  <text id="1326:4243" name="Text" x="0" y="0" width="147.3300018310547" height="22" />
+                </frame>
+                <frame id="1326:4244" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1326:4245" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1326:4246" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1326:4247" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4248" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1326:4249" name="Selfoss, Iceland" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1326:4250" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1326:4251" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1326:4252" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1326:4253" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1326:4254" name="Article" x="978" y="0" width="302" height="331">
+            <frame id="1326:4255" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1326:4256" name="Link → Victoria Peak Harbour Suite" x="0" y="0" width="300" height="225" />
+              <frame id="1326:4257" name="Button - Save Victoria Peak Harbour Suite" x="256" y="12" width="32" height="32">
+                <frame id="1326:4258" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4259" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4260" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1326:4261" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1326:4262" name="Heading 3" x="0" y="0" width="145.72999572753906" height="22">
+                  <text id="1326:4263" name="Text" x="0" y="0" width="145.72999572753906" height="22" />
+                </frame>
+                <frame id="1326:4264" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1326:4265" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1326:4266" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1326:4267" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4268" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1326:4269" name="Mid-Levels, Hong Kong" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1326:4270" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1326:4271" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1326:4272" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1326:4273" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4274" name="Section - 6. EXPERIENCE / LISTING ROW (4 Larger Cards — &quot;Ways to tour...&quot;)" x="0" y="1567.5" width="1440" height="475">
+        <frame id="1326:4275" name="Container" x="80" y="0" width="1280" height="56">
+          <frame id="1326:4276" name="Container" x="0" y="0" width="442.5299987792969" height="56">
+            <frame id="1326:4277" name="Heading 2" x="0" y="0" width="442.5299987792969" height="32">
+              <text id="1326:4278" name="Text" x="0" y="0" width="442.5299987792969" height="32" />
+            </frame>
+            <frame id="1326:4279" name="Container" x="0" y="36" width="442.5299987792969" height="20">
+              <text id="1326:4280" name="Text" x="0" y="0" width="347.1600036621094" height="20" />
+            </frame>
+          </frame>
+          <frame id="1326:4281" name="Button - Next experiences" x="1244" y="20" width="36" height="36">
+            <frame id="1326:4282" name="Container" x="10" y="10" width="16" height="16">
+              <vector id="1326:4283" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1326:4284" name="Container" x="80" y="76" width="1280" height="399">
+          <frame id="1326:4285" name="Article" x="0" y="0" width="302" height="399">
+            <frame id="1326:4286" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1326:4287" name="Link → Private Hinoki Cedar Bath Retreat" x="0" y="0" width="300" height="300" />
+              <frame id="1326:4288" name="Button - Save Private Hinoki Bath" x="256" y="12" width="32" height="32">
+                <frame id="1326:4289" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4290" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4291" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1326:4292" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1326:4293" name="Hinoki Cedar Bath Stay" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1326:4294" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1326:4295" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1326:4296" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1326:4297" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1326:4298" name="Container" x="52.94000244140625" y="0" width="38.16999816894531" height="18">
+                  <text id="1326:4299" name="Text" x="0" y="0" width="38.16999816894531" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4300" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1326:4301" name="Container" x="0" y="4" width="168" height="18">
+                  <frame id="1336:6890" name="Frame 10" x="0" y="0" width="42" height="17">
+                    <text id="1336:6887" name="$289" x="0" y="0.5" width="37" height="17" />
+                    <frame id="1336:6886" name="Frame 9" x="0" y="8.5" width="37" height="0" />
+                  </frame>
+                  <text id="1326:4302" name="from $240 per night" x="42" y="0" width="147" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1326:4303" name="Article" x="326" y="0" width="302" height="399">
+            <frame id="1326:4304" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1326:4305" name="Link → Moss Garden Machiya Stay" x="0" y="0" width="300" height="300" />
+              <frame id="1326:4306" name="Button - Save Moss Garden Machiya" x="256" y="12" width="32" height="32">
+                <frame id="1326:4307" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4308" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4309" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1326:4310" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1326:4311" name="Moss Garden Walk" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1326:4312" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1326:4313" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1326:4314" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1326:4315" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1326:4316" name="Container" x="52.94000244140625" y="0" width="29.09000015258789" height="18">
+                  <text id="1326:4317" name="Text" x="0" y="0" width="29.09000015258789" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4318" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1326:4319" name="Container" x="0" y="4" width="145" height="18">
+                  <frame id="1336:6891" name="Frame 10" x="0" y="0" width="42" height="17">
+                    <text id="1336:6892" name="$200" x="0" y="0.5" width="37" height="17" />
+                    <frame id="1336:6893" name="Frame 9" x="0" y="8.5" width="37" height="0" />
+                  </frame>
+                  <text id="1326:4320" name="from $125 per guest" x="42" y="0" width="145" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1326:4321" name="Article" x="652" y="0" width="302" height="399">
+            <frame id="1326:4322" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1326:4323" name="Link → Ubud Bamboo Architecture Stay" x="0" y="0" width="300" height="300" />
+              <frame id="1326:4324" name="Button - Save Ubud Bamboo Villa" x="256" y="12" width="32" height="32">
+                <frame id="1326:4325" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4326" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4327" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1326:4328" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1326:4329" name="Ubud Bamboo Retreat" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1326:4330" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1326:4331" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1326:4332" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1326:4333" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1326:4334" name="Container" x="52.94000244140625" y="0" width="38.16999816894531" height="18">
+                  <text id="1326:4335" name="Text" x="0" y="0" width="38.16999816894531" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4336" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1326:4337" name="Container" x="0" y="4" width="150" height="18">
+                  <frame id="1336:6896" name="Frame 10" x="0" y="0" width="42" height="17">
+                    <text id="1336:6897" name="$499" x="0" y="0.5" width="42" height="17" />
+                    <frame id="1336:6898" name="Frame 9" x="0" y="8.5" width="37" height="0" />
+                  </frame>
+                  <text id="1326:4338" name="from $360 per night" x="42" y="0" width="137" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1326:4339" name="Article" x="978" y="0" width="302" height="399">
+            <frame id="1326:4340" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1326:4341" name="Link → Big Sur Forest Cabin" x="0" y="0" width="300" height="300" />
+              <frame id="1326:4342" name="Button - Save Big Sur Cabin" x="256" y="12" width="32" height="32">
+                <frame id="1326:4343" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1326:4344" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1326:4345" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1326:4346" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1326:4347" name="Big Sur Forest Cabin" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1326:4348" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1326:4349" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1326:4350" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1326:4351" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1326:4352" name="Container" x="52.94000244140625" y="0" width="29.09000015258789" height="18">
+                  <text id="1326:4353" name="Text" x="0" y="0" width="29.09000015258789" height="18" />
+                </frame>
+              </frame>
+              <frame id="1326:4354" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1326:4355" name="Container" x="0" y="4" width="138" height="18">
+                  <frame id="1336:6901" name="Frame 10" x="0" y="0" width="42" height="17">
+                    <text id="1336:6902" name="$450" x="0" y="0.5" width="37" height="17" />
+                    <frame id="1336:6903" name="Frame 9" x="0" y="8.5" width="37" height="0" />
+                  </frame>
+                  <text id="1326:4356" name="from $310 per night" x="42" y="0" width="134" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4357" name="Section - 7. SPLIT PROMO BANNERS (2 Stacked Horizontal Banners)" x="0" y="2098.5" width="1440" height="476">
+        <frame id="1326:4358" name="Article" x="80" y="0" width="1280" height="226">
+          <frame id="1326:4359" name="Background" x="1" y="1" width="426" height="224">
+            <frame id="1326:4360" name="Coastal New England cottage in autumn" x="0" y="0" width="426" height="224" />
+          </frame>
+          <frame id="1326:4361" name="Container" x="427" y="29" width="852" height="168">
+            <frame id="1326:4362" name="Container" x="32" y="32" width="570.4500122070312" height="104">
+              <frame id="1326:4363" name="Container" x="0" y="0" width="570.4500122070312" height="16">
+                <text id="1326:4364" name="Text" x="0" y="0" width="227.75" height="16" />
+              </frame>
+              <frame id="1326:4365" name="Heading 2" x="0" y="24" width="570.4500122070312" height="32">
+                <text id="1326:4366" name="Text" x="0" y="0" width="552.4099731445312" height="32" />
+              </frame>
+              <frame id="1326:4367" name="Container" x="0" y="64" width="570.4500122070312" height="40">
+                <text id="1326:4368" name="Text" x="0" y="0" width="570.4500122070312" height="40" />
+              </frame>
+            </frame>
+            <frame id="1326:4369" name="Link" x="712.1699829101562" y="64" width="107.83000183105469" height="40">
+              <frame id="1326:4370" name="Container" x="21" y="11" width="65.83000183105469" height="18">
+                <text id="1326:4371" name="Text" x="0" y="0" width="65.83000183105469" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1326:4372" name="Article" x="80" y="250" width="1280" height="226">
+          <frame id="1326:4373" name="Background" x="1" y="1" width="426" height="224">
+            <frame id="1326:4374" name="Sunlit Tuscan terrace overlooking Florence" x="0" y="0" width="426" height="224" />
+          </frame>
+          <frame id="1326:4375" name="Container" x="427" y="29" width="852" height="168">
+            <frame id="1326:4376" name="Container" x="32" y="32" width="568.1099853515625" height="104">
+              <frame id="1326:4377" name="Container" x="0" y="0" width="568.1099853515625" height="16">
+                <text id="1326:4378" name="Text" x="0" y="0" width="155.02999877929688" height="16" />
+              </frame>
+              <frame id="1326:4379" name="Heading 2" x="0" y="24" width="568.1099853515625" height="32">
+                <text id="1326:4380" name="Text" x="0" y="0" width="318.75" height="32" />
+              </frame>
+              <frame id="1326:4381" name="Container" x="0" y="64" width="568.1099853515625" height="40">
+                <text id="1326:4382" name="Text" x="0" y="0" width="568.1099853515625" height="40" />
+              </frame>
+            </frame>
+            <frame id="1326:4383" name="Link" x="711.6900024414062" y="64" width="108.30999755859375" height="40">
+              <frame id="1326:4384" name="Container" x="21" y="11" width="66.30999755859375" height="18">
+                <text id="1326:4385" name="Text" x="0" y="0" width="66.30999755859375" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4386" name="Section - 8. MORE TO EXPLORE (3-Column Grid on Light Gray Band)" x="0" y="2630.5" width="1440" height="444.66668701171875">
+        <frame id="1326:4387" name="Container" x="0" y="49" width="1440" height="346.66668701171875">
+          <frame id="1326:4388" name="Heading 2" x="80" y="0" width="1280" height="32">
+            <text id="1326:4389" name="More to explore" x="0" y="0" width="1280" height="32" />
+          </frame>
+          <frame id="1326:4390" name="Container" x="80" y="56" width="1280" height="290.66668701171875">
+            <frame id="1326:4391" name="Link" x="0" y="0" width="410.6666564941406" height="290.6666564941406">
+              <frame id="1326:4392" name="Background+Border" x="0" y="0" width="410.6666564941406" height="256.6666564941406">
+                <frame id="1326:4393" name="Minimalist Japanese timber bedroom" x="1" y="1" width="408.6666564941406" height="254.66665649414062" />
+                <frame id="1326:4394" name="Overlay" x="365.6600036621094" y="13" width="32" height="32">
+                  <frame id="1326:4395" name="Container" x="8" y="8" width="16" height="16">
+                    <vector id="1326:4396" name="Icon" x="0" y="0" width="16" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1326:4397" name="Heading 3" x="0" y="268.6666564941406" width="410.6666564941406" height="22">
+                <text id="1326:4398" name="Text" x="5.2933349609375" y="0" width="400.0799865722656" height="22" />
+              </frame>
+            </frame>
+            <frame id="1326:4399" name="Link" x="434.6666564941406" y="0" width="410.66668701171875" height="290.66668701171875">
+              <frame id="1326:4400" name="Background+Border" x="0" y="0" width="410.66668701171875" height="256.66668701171875">
+                <frame id="1326:4401" name="Cotswolds family countryside cottage" x="1" y="1" width="408.66668701171875" height="254.66668701171875" />
+                <frame id="1326:4402" name="Overlay" x="365.6700134277344" y="13" width="32" height="32">
+                  <frame id="1326:4403" name="Container" x="8" y="8" width="16" height="16">
+                    <vector id="1326:4404" name="Icon" x="0" y="0" width="16" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1326:4405" name="Heading 3" x="0" y="268.66668701171875" width="410.66668701171875" height="22">
+                <text id="1326:4406" name="Text" x="25.058349609375" y="0" width="360.54998779296875" height="22" />
+              </frame>
+            </frame>
+            <frame id="1326:4407" name="Link" x="869.3333740234375" y="0" width="410.66668701171875" height="290.66668701171875">
+              <frame id="1326:4408" name="Background+Border" x="0" y="0" width="410.66668701171875" height="256.66668701171875">
+                <frame id="1326:4409" name="Nordic glass cabin in Iceland" x="1" y="1" width="408.66668701171875" height="254.66668701171875" />
+                <frame id="1326:4410" name="Overlay" x="365.6499938964844" y="13" width="32" height="32">
+                  <frame id="1326:4411" name="Container" x="8" y="8" width="16" height="16">
+                    <vector id="1326:4412" name="Icon" x="0" y="0" width="16" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1326:4413" name="Heading 3" x="0" y="268.66668701171875" width="410.66668701171875" height="22">
+                <text id="1326:4414" name="Text" x="39.98834228515625" y="0" width="330.69000244140625" height="22" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1326:4415" name="Section - 9. DREAM YOUR NEXT TRIP (Destination Overlay Cards)" x="0" y="3131.166748046875" width="1440" height="326.5">
+        <frame id="1326:4416" name="Container" x="80" y="0" width="1280" height="56">
+          <frame id="1326:4417" name="Container" x="0" y="0" width="371.75" height="56">
+            <frame id="1326:4418" name="Heading 2" x="0" y="0" width="371.75" height="32">
+              <text id="1326:4419" name="Text" x="0" y="0" width="263.3800048828125" height="32" />
+            </frame>
+            <frame id="1326:4420" name="Container" x="0" y="36" width="371.75" height="20">
+              <text id="1326:4421" name="Text" x="0" y="0" width="371.75" height="20" />
+            </frame>
+          </frame>
+          <frame id="1326:4422" name="Button - Next destinations" x="1244" y="20" width="36" height="36">
+            <frame id="1326:4423" name="Container" x="10" y="10" width="16" height="16">
+              <vector id="1326:4424" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1326:4425" name="Container" x="80" y="76" width="1280" height="226.5">
+          <frame id="1326:4426" name="Link" x="0" y="0" width="302" height="226.5">
+            <frame id="1326:4427" name="Nusa Dua, Bali" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4428" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4429" name="Container" x="17" y="183.5" width="137.8800048828125" height="26">
+              <text id="1326:4430" name="Text" x="0" y="0" width="137.8800048828125" height="26" />
+            </frame>
+          </frame>
+          <frame id="1326:4431" name="Link" x="326" y="0" width="302" height="226.5">
+            <frame id="1326:4432" name="Kyoto, Japan" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4433" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4434" name="Container" x="17" y="183.5" width="125.16999816894531" height="26">
+              <text id="1326:4435" name="Text" x="0" y="0" width="125.16999816894531" height="26" />
+            </frame>
+          </frame>
+          <frame id="1326:4436" name="Link" x="652" y="0" width="302" height="226.5">
+            <frame id="1326:4437" name="Paris, France" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4438" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4439" name="Container" x="17" y="183.5" width="124.47000122070312" height="26">
+              <text id="1326:4440" name="Text" x="0" y="0" width="124.47000122070312" height="26" />
+            </frame>
+          </frame>
+          <frame id="1326:4441" name="Link" x="978" y="0" width="302" height="226.5">
+            <frame id="1326:4442" name="Positano, Italy" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1326:4443" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1326:4444" name="Container" x="17" y="183.5" width="135.36000061035156" height="26">
+              <text id="1326:4445" name="Text" x="0" y="0" width="135.36000061035156" height="26" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="1326:4446" name="Footer - 10. COMPREHENSIVE MULTI-COLUMN AIRBNB FOOTER" x="0" y="3808.6669921875" width="1440" height="304">
+      <frame id="1326:4447" name="Container" x="0" y="1" width="1440" height="303">
+        <frame id="1326:4448" name="HorizontalBorder" x="80" y="48" width="1280" height="163">
+          <frame id="1326:4449" name="Container" x="0" y="0" width="302" height="130">
+            <frame id="1326:4450" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1326:4451" name="Support" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1326:4452" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1326:4453" name="Help Centre" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4454" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1326:4455" name="AirCover" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4456" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1326:4457" name="Anti-discrimination" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4458" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1326:4459" name="Cancellation options" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+          <frame id="1326:4460" name="Container" x="326" y="0" width="302" height="130">
+            <frame id="1326:4461" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1326:4462" name="Hosting" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1326:4463" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1326:4464" name="Airbnb your home" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4465" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1326:4466" name="AirCover for Hosts" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4467" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1326:4468" name="Hosting resources" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4469" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1326:4470" name="Community forum" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+          <frame id="1326:4471" name="Container" x="652" y="0" width="302" height="130">
+            <frame id="1326:4472" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1326:4473" name="Explore" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1326:4474" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1326:4475" name="Stays gallery" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4476" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1326:4477" name="Featured Kyoto Villa" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4478" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1326:4479" name="Experiences" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4480" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1326:4481" name="Travel guides" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+          <frame id="1326:4482" name="Container" x="978" y="0" width="302" height="130">
+            <frame id="1326:4483" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1326:4484" name="Airbnb" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1326:4485" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1326:4486" name="Newsroom" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4487" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1326:4488" name="New features" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4489" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1326:4490" name="Careers" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1326:4491" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1326:4492" name="Investors" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1326:4493" name="Container" x="80" y="211" width="1280" height="44">
+          <frame id="1326:4494" name="Container" x="0" y="24" width="310.9700012207031" height="20">
+            <text id="1326:4495" name="Text" x="0" y="0" width="310.9700012207031" height="20" />
+          </frame>
+          <frame id="1326:4496" name="Container" x="1116.18994140625" y="25" width="163.80999755859375" height="18">
+            <frame id="1326:4497" name="Container" x="0" y="0" width="105.66000366210938" height="18">
+              <frame id="1326:4498" name="Container" x="0" y="1" width="16" height="16">
+                <vector id="1326:4499" name="Icon" x="0" y="0" width="16" height="16" />
+              </frame>
+              <text id="1326:4500" name="Text" x="22" y="0" width="83.66000366210938" height="18" />
+            </frame>
+            <frame id="1326:4501" name="Container" x="121.6500015258789" y="0" width="42.15999984741211" height="18">
+              <text id="1326:4502" name="Text" x="0" y="0" width="42.15999984741211" height="18" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+  <frame id="1335:5495" name="Html → Body" x="7056" y="1955" width="1440" height="4112.6669921875">
+    <frame id="1335:5496" name="Header - 1. HEADER &amp; SEARCH" x="0" y="0" width="1440" height="344">
+      <frame id="1335:5497" name="Container" x="0" y="0" width="1440" height="80">
+        <frame id="1335:5503" name="Nav - Primary navigation" x="518.1400146484375" y="31" width="378.70001220703125" height="18">
+          <frame id="1335:5504" name="Link" x="0" y="0" width="60" height="18">
+            <text id="1335:5505" name="Discover" x="0" y="0" width="60" height="18" />
+          </frame>
+          <frame id="1335:5506" name="Link" x="92" y="0" width="49" height="18">
+            <text id="1335:5507" name="Review" x="0" y="0" width="49" height="18" />
+          </frame>
+          <frame id="1335:5508" name="Link" x="173" y="0" width="80" height="18">
+            <text id="1335:5509" name="Plan with AI" x="0" y="0" width="80" height="18" />
+          </frame>
+          <frame id="1335:5510" name="Link" x="285" y="0" width="93.69999694824219" height="18">
+            <text id="1335:5511" name="Text" x="0" y="0" width="93.69999694824219" height="18" />
+          </frame>
+        </frame>
+        <frame id="1335:5512" name="Right Currency &amp; Sign in Pill" x="1182.6099853515625" y="21" width="177.38999938964844" height="38">
+          <frame id="1335:5513" name="Button" x="0" y="2" width="75.52999877929688" height="34">
+            <frame id="1335:5514" name="Container" x="12" y="9" width="16" height="16">
+              <vector id="1335:5515" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+            <frame id="1335:5516" name="Container" x="34" y="8" width="29.530000686645508" height="18">
+              <text id="1335:5517" name="Text" x="0" y="0" width="29.530000686645508" height="18" />
+            </frame>
+          </frame>
+          <frame id="1335:5518" name="Link" x="91.52999877929688" y="0" width="85.86000061035156" height="38">
+            <frame id="1335:5519" name="Container" x="20" y="10" width="45.86000061035156" height="18">
+              <text id="1335:5520" name="Text" x="0" y="0" width="45.86000061035156" height="18" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1335:6303" name="Frame 10" x="78" y="14" width="122" height="52">
+          <rounded-rectangle id="1335:6301" name="Airbnb_Logo_Bélo 2" x="10" y="10" width="102" height="32" />
+        </frame>
+      </frame>
+      <frame id="1335:5521" name="Centered &quot;Where to?&quot; + Category Tabs + Prominent Search Pill" x="0" y="58" width="1440" height="285">
+        <frame id="1335:6190" name="Frame 7" x="473" y="0" width="494" height="123">
+          <text id="1335:6193" name="Where to?" x="154" y="71" width="216" height="52" />
+          <frame id="1335:6209" name="Group 1" x="5" y="0" width="178" height="135">
+            <instance id="1335:6184" name="Union" x="5" y="0" width="178" height="135" />
+            <frame id="1335:6208" name="Frame 8" x="30" y="28" width="68" height="88">
+              <text id="1335:6203" name="Traveler’s Stories" x="0" y="0" width="119" height="18" />
+              <text id="1335:6204" name="Travel Stories" x="0" y="35" width="119" height="18" />
+              <text id="1335:6206" name="Travel Games" x="0" y="70" width="105" height="18" />
+            </frame>
+          </frame>
+        </frame>
+        <instance id="1357:4093" name="Category Tabs" x="447.2099914550781" y="143" width="545.5800170898438" height="27" />
+        <instance id="1335:5554" name="Navigation" x="348.5" y="190" width="743" height="63" />
+      </frame>
+    </frame>
+    <frame id="1335:5555" name="Main" x="0" y="344" width="1440" height="3489.666748046875">
+      <frame id="1335:5556" name="Section - 2. IMMERSIVE HERO SECTION" x="0" y="32" width="1440" height="460">
+        <frame id="1335:5557" name="Overlay+Border+Shadow" x="80" y="0" width="1280" height="460">
+          <rounded-rectangle id="1335:5558" name="Gradient" x="1" y="1" width="1278" height="458" />
+          <frame id="1335:5559" name="Container" x="1" y="1" width="576" height="458">
+            <frame id="1335:5560" name="Background:align-flex-start" x="48" y="112" width="480" height="24">
+              <frame id="1335:5561" name="Background" x="0" y="0" width="137.80999755859375" height="24">
+                <text id="1335:5562" name="Text" x="12" y="4" width="113.80999755859375" height="16" />
+              </frame>
+            </frame>
+            <frame id="1335:5563" name="Heading 1" x="48" y="156" width="480" height="52">
+              <text id="1335:5564" name="Plan your kind of trip" x="0" y="0" width="480" height="52" />
+            </frame>
+            <frame id="1335:5565" name="Container" x="48" y="228" width="480" height="48">
+              <text id="1335:5566" name="Get custom stays and local picks tailored to how you travel— from quiet cedar villas to sunlit coastal retreats." x="0" y="0" width="480" height="48" />
+            </frame>
+            <frame id="1335:5567" name="Container" x="48" y="296" width="480" height="50">
+              <frame id="1335:5568" name="Link" x="0" y="4" width="193.05999755859375" height="46">
+                <frame id="1335:5569" name="Container" x="24" y="15" width="16" height="16">
+                  <vector id="1335:5570" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+                <text id="1335:5571" name="Text" x="48" y="14" width="121.05999755859375" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1335:5572" name="Section - 3. FEATURED HIGHLIGHTS (Two Side-by-Side Editorial Cards)" x="0" y="548" width="1440" height="162">
+        <frame id="1335:5573" name="Container" x="80" y="0" width="1280" height="162">
+          <frame id="1335:5574" name="Article" x="0" y="0" width="628" height="162">
+            <frame id="1335:5575" name="Parisian loft stay" x="17" y="17" width="160" height="128" />
+            <frame id="1335:5576" name="Container" x="197" y="37" width="414" height="88">
+              <frame id="1335:5577" name="Container" x="0" y="0" width="414" height="16">
+                <text id="1335:5578" name="CITY GUIDE · PARIS" x="0" y="0" width="414" height="16" />
+              </frame>
+              <frame id="1335:5579" name="Heading 2" x="0" y="24" width="414" height="26">
+                <text id="1335:5580" name="Where the best Paris hosts stay" x="0" y="0" width="414" height="26" />
+              </frame>
+              <frame id="1335:5581" name="Container" x="0" y="58" width="414" height="30">
+                <frame id="1335:5582" name="Link" x="0" y="0" width="92.44000244140625" height="30">
+                  <text id="1335:5583" name="Text" x="17" y="7" width="58.439998626708984" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1335:5584" name="Article" x="652" y="0" width="628" height="162">
+            <frame id="1335:5585" name="Kyoto cedar machiya interior" x="17" y="17" width="160" height="128" />
+            <frame id="1335:5586" name="Container" x="197" y="37" width="414" height="88">
+              <frame id="1335:5587" name="Container" x="0" y="0" width="414" height="16">
+                <text id="1335:5588" name="DESIGN EDIT · KYOTO" x="0" y="0" width="414" height="16" />
+              </frame>
+              <frame id="1335:5589" name="Heading 2" x="0" y="24" width="414" height="26">
+                <text id="1335:5590" name="Inside Kyoto&#39;s quiet cedar machiyas" x="0" y="0" width="414" height="26" />
+              </frame>
+              <frame id="1335:5591" name="Container" x="0" y="58" width="414" height="30">
+                <frame id="1335:5592" name="Link" x="0" y="0" width="92.44000244140625" height="30">
+                  <text id="1335:5593" name="Text" x="17" y="7" width="58.439998626708984" height="16" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1335:5594" name="Section - 4. CATEGORY / REGION ROW (World, Europe, Asia, South Pacific)" x="0" y="766" width="1440" height="302.5">
+        <frame id="1335:5595" name="Container" x="80" y="0" width="1280" height="56">
+          <frame id="1335:5596" name="Container" x="0" y="0" width="492.2200012207031" height="56">
+            <frame id="1335:5597" name="Heading 2" x="0" y="0" width="492.2200012207031" height="32">
+              <text id="1335:5598" name="Text" x="0" y="0" width="492.2200012207031" height="32" />
+            </frame>
+            <frame id="1335:5599" name="Container" x="0" y="36" width="492.2200012207031" height="20">
+              <text id="1335:5600" name="Text" x="0" y="0" width="388.45001220703125" height="20" />
+            </frame>
+          </frame>
+          <frame id="1335:5601" name="Button - Scroll regions right" x="1244" y="20" width="36" height="36">
+            <frame id="1335:5602" name="Container" x="10" y="10" width="16" height="16">
+              <vector id="1335:5603" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1335:5604" name="Container" x="80" y="76" width="1280" height="226.5">
+          <frame id="1335:5605" name="Link" x="0" y="0" width="302" height="226.5">
+            <frame id="1335:5606" name="World coastal stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5607" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5608" name="Container" x="17" y="177.5" width="73.55999755859375" height="32">
+              <text id="1335:5609" name="Text" x="0" y="0" width="73.55999755859375" height="32" />
+            </frame>
+          </frame>
+          <frame id="1335:5610" name="Link" x="326" y="0" width="302" height="226.5">
+            <frame id="1335:5611" name="Europe stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5612" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5613" name="Container" x="17" y="177.5" width="87.36000061035156" height="32">
+              <text id="1335:5614" name="Text" x="0" y="0" width="87.36000061035156" height="32" />
+            </frame>
+          </frame>
+          <frame id="1335:5615" name="Link" x="652" y="0" width="302" height="226.5">
+            <frame id="1335:5616" name="Asia stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5617" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5618" name="Container" x="17" y="177.5" width="53.75" height="32">
+              <text id="1335:5619" name="Text" x="0" y="0" width="53.75" height="32" />
+            </frame>
+          </frame>
+          <frame id="1335:5620" name="Link" x="978" y="0" width="302" height="226.5">
+            <frame id="1335:5621" name="Americas stays" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5622" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5623" name="Container" x="17" y="177.5" width="117.61000061035156" height="32">
+              <text id="1335:5624" name="Text" x="0" y="0" width="117.61000061035156" height="32" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1335:5625" name="Section - 5. RECENTLY VIEWED (Horizontal 4-card row with left/right arrows)" x="0" y="1124.5" width="1440" height="387">
+        <frame id="1335:5626" name="Container" x="80" y="0" width="1280" height="36">
+          <frame id="1335:5627" name="Heading 2" x="0" y="2" width="202.86000061035156" height="32">
+            <text id="1335:5628" name="Text" x="0" y="0" width="202.86000061035156" height="32" />
+          </frame>
+          <frame id="1335:5629" name="Container" x="1200" y="0" width="80" height="36">
+            <frame id="1335:5630" name="Button - Previous recently viewed" x="0" y="0" width="36" height="36">
+              <frame id="1335:5631" name="Container" x="10" y="10" width="16" height="16">
+                <vector id="1335:5632" name="Icon" x="0" y="0" width="16" height="16" />
+              </frame>
+            </frame>
+            <frame id="1335:5633" name="Button - Next recently viewed" x="44" y="0" width="36" height="36">
+              <frame id="1335:5634" name="Container" x="10" y="10" width="16" height="16">
+                <vector id="1335:5635" name="Icon" x="0" y="0" width="16" height="16" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1335:5636" name="Container" x="80" y="56" width="1280" height="331">
+          <frame id="1335:5637" name="Article" x="0" y="0" width="302" height="331">
+            <frame id="1335:5638" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1335:5639" name="Link → Kyoto Cedar Villa" x="0" y="0" width="300" height="225" />
+              <frame id="1335:5640" name="Button - Save Kyoto Cedar Villa" x="256" y="12" width="32" height="32">
+                <frame id="1335:5641" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5642" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5643" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1335:5644" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1335:5645" name="Heading 3" x="0" y="0" width="132.9499969482422" height="22">
+                  <text id="1335:5646" name="Text" x="0" y="0" width="132.9499969482422" height="22" />
+                </frame>
+                <frame id="1335:5647" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1335:5648" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1335:5649" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1335:5650" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5651" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1335:5652" name="Higashiyama, Kyoto" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1335:5653" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1335:5654" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1335:5655" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1335:5656" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1335:5657" name="Article" x="326" y="0" width="302" height="331">
+            <frame id="1335:5658" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1335:5659" name="Link → Cotswolds Stone Cottage" x="0" y="0" width="300" height="225" />
+              <frame id="1335:5660" name="Button - Save Cotswolds Stone Cottage" x="256" y="12" width="32" height="32">
+                <frame id="1335:5661" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5662" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5663" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1335:5664" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1335:5665" name="Heading 3" x="0" y="0" width="196.13999938964844" height="22">
+                  <text id="1335:5666" name="Text" x="0" y="0" width="196.13999938964844" height="22" />
+                </frame>
+                <frame id="1335:5667" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1335:5668" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1335:5669" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1335:5670" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5671" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1335:5672" name="Bibury, UK" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1335:5673" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1335:5674" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1335:5675" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1335:5676" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1335:5677" name="Article" x="652" y="0" width="302" height="331">
+            <frame id="1335:5678" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1335:5679" name="Link → Nordic Glass Cabin" x="0" y="0" width="300" height="225" />
+              <frame id="1335:5680" name="Button - Save Nordic Glass Cabin" x="256" y="12" width="32" height="32">
+                <frame id="1335:5681" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5682" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5683" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1335:5684" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1335:5685" name="Heading 3" x="0" y="0" width="147.3300018310547" height="22">
+                  <text id="1335:5686" name="Text" x="0" y="0" width="147.3300018310547" height="22" />
+                </frame>
+                <frame id="1335:5687" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1335:5688" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1335:5689" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1335:5690" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5691" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1335:5692" name="Selfoss, Iceland" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1335:5693" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1335:5694" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1335:5695" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1335:5696" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1335:5697" name="Article" x="978" y="0" width="302" height="331">
+            <frame id="1335:5698" name="Background" x="1" y="1" width="300" height="225">
+              <frame id="1335:5699" name="Link → Victoria Peak Harbour Suite" x="0" y="0" width="300" height="225" />
+              <frame id="1335:5700" name="Button - Save Victoria Peak Harbour Suite" x="256" y="12" width="32" height="32">
+                <frame id="1335:5701" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5702" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5703" name="Link" x="1" y="226" width="300" height="104">
+              <frame id="1335:5704" name="Container" x="14" y="14" width="272" height="22">
+                <frame id="1335:5705" name="Heading 3" x="0" y="0" width="145.72999572753906" height="22">
+                  <text id="1335:5706" name="Text" x="0" y="0" width="145.72999572753906" height="22" />
+                </frame>
+                <frame id="1335:5707" name="Container" x="223.05999755859375" y="2" width="48.94000244140625" height="18">
+                  <frame id="1335:5708" name="Container" x="0" y="2" width="14" height="14">
+                    <vector id="1335:5709" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                  </frame>
+                  <text id="1335:5710" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5711" name="Container" x="14" y="40" width="272" height="20">
+                <text id="1335:5712" name="Mid-Levels, Hong Kong" x="0" y="0" width="272" height="20" />
+              </frame>
+              <frame id="1335:5713" name="Margin" x="14" y="64" width="272" height="26">
+                <frame id="1335:5714" name="Paragraph" x="0" y="4" width="272" height="22">
+                  <text id="1335:5715" name="Text" x="0" y="0" width="45.77000045776367" height="22" />
+                  <text id="1335:5716" name="Text" x="45.77000045776367" y="2" width="33.11000061035156" height="20" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1335:5717" name="Section - 6. EXPERIENCE / LISTING ROW (4 Larger Cards — &quot;Ways to tour...&quot;)" x="0" y="1567.5" width="1440" height="475">
+        <frame id="1335:5718" name="Container" x="80" y="0" width="1280" height="56">
+          <frame id="1335:5719" name="Container" x="0" y="0" width="442.5299987792969" height="56">
+            <frame id="1335:5720" name="Heading 2" x="0" y="0" width="442.5299987792969" height="32">
+              <text id="1335:5721" name="Text" x="0" y="0" width="442.5299987792969" height="32" />
+            </frame>
+            <frame id="1335:5722" name="Container" x="0" y="36" width="442.5299987792969" height="20">
+              <text id="1335:5723" name="Text" x="0" y="0" width="347.1600036621094" height="20" />
+            </frame>
+          </frame>
+          <frame id="1335:5724" name="Button - Next experiences" x="1244" y="20" width="36" height="36">
+            <frame id="1335:5725" name="Container" x="10" y="10" width="16" height="16">
+              <vector id="1335:5726" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1335:5727" name="Container" x="80" y="76" width="1280" height="399">
+          <frame id="1335:5728" name="Article" x="0" y="0" width="302" height="399">
+            <frame id="1335:5729" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1335:5730" name="Link → Private Hinoki Cedar Bath Retreat" x="0" y="0" width="300" height="300" />
+              <frame id="1335:5731" name="Button - Save Private Hinoki Bath" x="256" y="12" width="32" height="32">
+                <frame id="1335:5732" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5733" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5734" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1335:5735" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1335:5736" name="Hinoki Cedar Bath Stay" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1335:5737" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1335:5738" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1335:5739" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1335:5740" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1335:5741" name="Container" x="52.94000244140625" y="0" width="38.16999816894531" height="18">
+                  <text id="1335:5742" name="Text" x="0" y="0" width="38.16999816894531" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5743" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1335:5744" name="Container" x="0" y="4" width="272" height="18">
+                  <text id="1335:5745" name="from $240 per night" x="0" y="0" width="272" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1335:5746" name="Article" x="326" y="0" width="302" height="399">
+            <frame id="1335:5747" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1335:5748" name="Link → Moss Garden Machiya Stay" x="0" y="0" width="300" height="300" />
+              <frame id="1335:5749" name="Button - Save Moss Garden Machiya" x="256" y="12" width="32" height="32">
+                <frame id="1335:5750" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5751" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5752" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1335:5753" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1335:5754" name="Moss Garden Walk" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1335:5755" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1335:5756" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1335:5757" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1335:5758" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1335:5759" name="Container" x="52.94000244140625" y="0" width="29.09000015258789" height="18">
+                  <text id="1335:5760" name="Text" x="0" y="0" width="29.09000015258789" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5761" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1335:5762" name="Container" x="0" y="4" width="272" height="18">
+                  <text id="1335:5763" name="from $125 per guest" x="0" y="0" width="272" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1335:5764" name="Article" x="652" y="0" width="302" height="399">
+            <frame id="1335:5765" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1335:5766" name="Link → Ubud Bamboo Architecture Stay" x="0" y="0" width="300" height="300" />
+              <frame id="1335:5767" name="Button - Save Ubud Bamboo Villa" x="256" y="12" width="32" height="32">
+                <frame id="1335:5768" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5769" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5770" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1335:5771" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1335:5772" name="Ubud Bamboo Retreat" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1335:5773" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1335:5774" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1335:5775" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1335:5776" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1335:5777" name="Container" x="52.94000244140625" y="0" width="38.16999816894531" height="18">
+                  <text id="1335:5778" name="Text" x="0" y="0" width="38.16999816894531" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5779" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1335:5780" name="Container" x="0" y="4" width="272" height="18">
+                  <text id="1335:5781" name="from $360 per night" x="0" y="0" width="272" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+          <frame id="1335:5782" name="Article" x="978" y="0" width="302" height="399">
+            <frame id="1335:5783" name="Background" x="1" y="1" width="300" height="300">
+              <frame id="1335:5784" name="Link → Big Sur Forest Cabin" x="0" y="0" width="300" height="300" />
+              <frame id="1335:5785" name="Button - Save Big Sur Cabin" x="256" y="12" width="32" height="32">
+                <frame id="1335:5786" name="Container" x="8" y="8" width="16" height="16">
+                  <vector id="1335:5787" name="Icon" x="0" y="0" width="16" height="16" />
+                </frame>
+              </frame>
+            </frame>
+            <frame id="1335:5788" name="Link" x="1" y="301" width="300" height="97">
+              <frame id="1335:5789" name="Heading 3" x="14" y="14" width="272" height="22">
+                <text id="1335:5790" name="Big Sur Forest Cabin" x="0" y="0" width="272" height="22" />
+              </frame>
+              <frame id="1335:5791" name="Container" x="14" y="39.5" width="272" height="18">
+                <frame id="1335:5792" name="Container" x="0" y="2" width="14" height="14">
+                  <vector id="1335:5793" name="Icon" x="0" y="0" width="14.020000457763672" height="14" />
+                </frame>
+                <text id="1335:5794" name="Text" x="18" y="0" width="30.940000534057617" height="18" />
+                <frame id="1335:5795" name="Container" x="52.94000244140625" y="0" width="29.09000015258789" height="18">
+                  <text id="1335:5796" name="Text" x="0" y="0" width="29.09000015258789" height="18" />
+                </frame>
+              </frame>
+              <frame id="1335:5797" name="Margin" x="14" y="61" width="272" height="22">
+                <frame id="1335:5798" name="Container" x="0" y="4" width="272" height="18">
+                  <text id="1335:5799" name="from $310 per night" x="0" y="0" width="272" height="18" />
+                </frame>
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1335:5800" name="Section - 7. SPLIT PROMO BANNERS (2 Stacked Horizontal Banners)" x="0" y="2098.5" width="1440" height="476">
+        <frame id="1335:5801" name="Article" x="80" y="0" width="1280" height="226">
+          <frame id="1335:5802" name="Background" x="1" y="1" width="426" height="224">
+            <frame id="1335:5803" name="Coastal New England cottage in autumn" x="0" y="0" width="426" height="224" />
+          </frame>
+          <frame id="1335:5804" name="Container" x="427" y="29" width="852" height="168">
+            <frame id="1335:5805" name="Container" x="32" y="32" width="570.4500122070312" height="104">
+              <frame id="1335:5806" name="Container" x="0" y="0" width="570.4500122070312" height="16">
+                <text id="1335:5807" name="Text" x="0" y="0" width="227.75" height="16" />
+              </frame>
+              <frame id="1335:5808" name="Heading 2" x="0" y="24" width="570.4500122070312" height="32">
+                <text id="1335:5809" name="Text" x="0" y="0" width="552.4099731445312" height="32" />
+              </frame>
+              <frame id="1335:5810" name="Container" x="0" y="64" width="570.4500122070312" height="40">
+                <text id="1335:5811" name="Text" x="0" y="0" width="570.4500122070312" height="40" />
+              </frame>
+            </frame>
+            <frame id="1335:5812" name="Link" x="712.1699829101562" y="64" width="107.83000183105469" height="40">
+              <frame id="1335:5813" name="Container" x="21" y="11" width="65.83000183105469" height="18">
+                <text id="1335:5814" name="Text" x="0" y="0" width="65.83000183105469" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1335:5815" name="Article" x="80" y="250" width="1280" height="226">
+          <frame id="1335:5816" name="Background" x="1" y="1" width="426" height="224">
+            <frame id="1335:5817" name="Sunlit Tuscan terrace overlooking Florence" x="0" y="0" width="426" height="224" />
+          </frame>
+          <frame id="1335:5818" name="Container" x="427" y="29" width="852" height="168">
+            <frame id="1335:5819" name="Container" x="32" y="32" width="568.1099853515625" height="104">
+              <frame id="1335:5820" name="Container" x="0" y="0" width="568.1099853515625" height="16">
+                <text id="1335:5821" name="Text" x="0" y="0" width="155.02999877929688" height="16" />
+              </frame>
+              <frame id="1335:5822" name="Heading 2" x="0" y="24" width="568.1099853515625" height="32">
+                <text id="1335:5823" name="Text" x="0" y="0" width="318.75" height="32" />
+              </frame>
+              <frame id="1335:5824" name="Container" x="0" y="64" width="568.1099853515625" height="40">
+                <text id="1335:5825" name="Text" x="0" y="0" width="568.1099853515625" height="40" />
+              </frame>
+            </frame>
+            <frame id="1335:5826" name="Link" x="711.6900024414062" y="64" width="108.30999755859375" height="40">
+              <frame id="1335:5827" name="Container" x="21" y="11" width="66.30999755859375" height="18">
+                <text id="1335:5828" name="Text" x="0" y="0" width="66.30999755859375" height="18" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1335:5829" name="Section - 8. MORE TO EXPLORE (3-Column Grid on Light Gray Band)" x="0" y="2630.5" width="1440" height="444.66668701171875">
+        <frame id="1335:5830" name="Container" x="0" y="49" width="1440" height="346.66668701171875">
+          <frame id="1335:5831" name="Heading 2" x="80" y="0" width="1280" height="32">
+            <text id="1335:5832" name="More to explore" x="0" y="0" width="1280" height="32" />
+          </frame>
+          <frame id="1335:5833" name="Container" x="80" y="56" width="1280" height="290.66668701171875">
+            <frame id="1335:5834" name="Link" x="0" y="0" width="410.6666564941406" height="290.6666564941406">
+              <frame id="1335:5835" name="Background+Border" x="0" y="0" width="410.6666564941406" height="256.6666564941406">
+                <frame id="1335:5836" name="Minimalist Japanese timber bedroom" x="1" y="1" width="408.6666564941406" height="254.66665649414062" />
+                <frame id="1335:5837" name="Overlay" x="365.6600036621094" y="13" width="32" height="32">
+                  <frame id="1335:5838" name="Container" x="8" y="8" width="16" height="16">
+                    <vector id="1335:5839" name="Icon" x="0" y="0" width="16" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1335:5840" name="Heading 3" x="0" y="268.6666564941406" width="410.6666564941406" height="22">
+                <text id="1335:5841" name="Text" x="5.2933349609375" y="0" width="400.0799865722656" height="22" />
+              </frame>
+            </frame>
+            <frame id="1335:5842" name="Link" x="434.6666564941406" y="0" width="410.66668701171875" height="290.66668701171875">
+              <frame id="1335:5843" name="Background+Border" x="0" y="0" width="410.66668701171875" height="256.66668701171875">
+                <frame id="1335:5844" name="Cotswolds family countryside cottage" x="1" y="1" width="408.66668701171875" height="254.66668701171875" />
+                <frame id="1335:5845" name="Overlay" x="365.6700134277344" y="13" width="32" height="32">
+                  <frame id="1335:5846" name="Container" x="8" y="8" width="16" height="16">
+                    <vector id="1335:5847" name="Icon" x="0" y="0" width="16" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1335:5848" name="Heading 3" x="0" y="268.66668701171875" width="410.66668701171875" height="22">
+                <text id="1335:5849" name="Text" x="25.058349609375" y="0" width="360.54998779296875" height="22" />
+              </frame>
+            </frame>
+            <frame id="1335:5850" name="Link" x="869.3333740234375" y="0" width="410.66668701171875" height="290.66668701171875">
+              <frame id="1335:5851" name="Background+Border" x="0" y="0" width="410.66668701171875" height="256.66668701171875">
+                <frame id="1335:5852" name="Nordic glass cabin in Iceland" x="1" y="1" width="408.66668701171875" height="254.66668701171875" />
+                <frame id="1335:5853" name="Overlay" x="365.6499938964844" y="13" width="32" height="32">
+                  <frame id="1335:5854" name="Container" x="8" y="8" width="16" height="16">
+                    <vector id="1335:5855" name="Icon" x="0" y="0" width="16" height="16" />
+                  </frame>
+                </frame>
+              </frame>
+              <frame id="1335:5856" name="Heading 3" x="0" y="268.66668701171875" width="410.66668701171875" height="22">
+                <text id="1335:5857" name="Text" x="39.98834228515625" y="0" width="330.69000244140625" height="22" />
+              </frame>
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+      <frame id="1335:5858" name="Section - 9. DREAM YOUR NEXT TRIP (Destination Overlay Cards)" x="0" y="3131.166748046875" width="1440" height="326.5">
+        <frame id="1335:5859" name="Container" x="80" y="0" width="1280" height="56">
+          <frame id="1335:5860" name="Container" x="0" y="0" width="371.75" height="56">
+            <frame id="1335:5861" name="Heading 2" x="0" y="0" width="371.75" height="32">
+              <text id="1335:5862" name="Text" x="0" y="0" width="263.3800048828125" height="32" />
+            </frame>
+            <frame id="1335:5863" name="Container" x="0" y="36" width="371.75" height="20">
+              <text id="1335:5864" name="Text" x="0" y="0" width="371.75" height="20" />
+            </frame>
+          </frame>
+          <frame id="1335:5865" name="Button - Next destinations" x="1244" y="20" width="36" height="36">
+            <frame id="1335:5866" name="Container" x="10" y="10" width="16" height="16">
+              <vector id="1335:5867" name="Icon" x="0" y="0" width="16" height="16" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1335:5868" name="Container" x="80" y="76" width="1280" height="226.5">
+          <frame id="1335:5869" name="Link" x="0" y="0" width="302" height="226.5">
+            <frame id="1335:5870" name="Nusa Dua, Bali" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5871" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5872" name="Container" x="17" y="183.5" width="137.8800048828125" height="26">
+              <text id="1335:5873" name="Text" x="0" y="0" width="137.8800048828125" height="26" />
+            </frame>
+          </frame>
+          <frame id="1335:5874" name="Link" x="326" y="0" width="302" height="226.5">
+            <frame id="1335:5875" name="Kyoto, Japan" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5876" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5877" name="Container" x="17" y="183.5" width="125.16999816894531" height="26">
+              <text id="1335:5878" name="Text" x="0" y="0" width="125.16999816894531" height="26" />
+            </frame>
+          </frame>
+          <frame id="1335:5879" name="Link" x="652" y="0" width="302" height="226.5">
+            <frame id="1335:5880" name="Paris, France" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5881" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5882" name="Container" x="17" y="183.5" width="124.47000122070312" height="26">
+              <text id="1335:5883" name="Text" x="0" y="0" width="124.47000122070312" height="26" />
+            </frame>
+          </frame>
+          <frame id="1335:5884" name="Link" x="978" y="0" width="302" height="226.5">
+            <frame id="1335:5885" name="Positano, Italy" x="1" y="1" width="300" height="224.5" />
+            <rounded-rectangle id="1335:5886" name="Gradient" x="1" y="1" width="300" height="224.5" />
+            <frame id="1335:5887" name="Container" x="17" y="183.5" width="135.36000061035156" height="26">
+              <text id="1335:5888" name="Text" x="0" y="0" width="135.36000061035156" height="26" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+    <frame id="1335:5889" name="Footer - 10. COMPREHENSIVE MULTI-COLUMN AIRBNB FOOTER" x="0" y="3833.666748046875" width="1440" height="304">
+      <frame id="1335:5890" name="Container" x="0" y="1" width="1440" height="303">
+        <frame id="1335:5891" name="HorizontalBorder" x="80" y="48" width="1280" height="163">
+          <frame id="1335:5892" name="Container" x="0" y="0" width="302" height="130">
+            <frame id="1335:5893" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1335:5894" name="Support" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1335:5895" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1335:5896" name="Help Centre" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5897" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1335:5898" name="AirCover" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5899" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1335:5900" name="Anti-discrimination" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5901" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1335:5902" name="Cancellation options" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+          <frame id="1335:5903" name="Container" x="326" y="0" width="302" height="130">
+            <frame id="1335:5904" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1335:5905" name="Hosting" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1335:5906" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1335:5907" name="Airbnb your home" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5908" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1335:5909" name="AirCover for Hosts" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5910" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1335:5911" name="Hosting resources" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5912" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1335:5913" name="Community forum" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+          <frame id="1335:5914" name="Container" x="652" y="0" width="302" height="130">
+            <frame id="1335:5915" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1335:5916" name="Explore" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1335:5917" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1335:5918" name="Stays gallery" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5919" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1335:5920" name="Featured Kyoto Villa" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5921" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1335:5922" name="Experiences" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5923" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1335:5924" name="Travel guides" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+          <frame id="1335:5925" name="Container" x="978" y="0" width="302" height="130">
+            <frame id="1335:5926" name="Heading 3" x="0" y="0" width="302" height="18">
+              <text id="1335:5927" name="Airbnb" x="0" y="0" width="302" height="18" />
+            </frame>
+            <frame id="1335:5928" name="Link" x="0" y="26" width="302" height="20">
+              <text id="1335:5929" name="Newsroom" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5930" name="Link" x="0" y="54" width="302" height="20">
+              <text id="1335:5931" name="New features" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5932" name="Link" x="0" y="82" width="302" height="20">
+              <text id="1335:5933" name="Careers" x="0" y="0" width="302" height="20" />
+            </frame>
+            <frame id="1335:5934" name="Link" x="0" y="110" width="302" height="20">
+              <text id="1335:5935" name="Investors" x="0" y="0" width="302" height="20" />
+            </frame>
+          </frame>
+        </frame>
+        <frame id="1335:5936" name="Container" x="80" y="211" width="1280" height="44">
+          <frame id="1335:5937" name="Container" x="0" y="24" width="310.9700012207031" height="20">
+            <text id="1335:5938" name="Text" x="0" y="0" width="310.9700012207031" height="20" />
+          </frame>
+          <frame id="1335:5939" name="Container" x="1116.18994140625" y="25" width="163.80999755859375" height="18">
+            <frame id="1335:5940" name="Container" x="0" y="0" width="105.66000366210938" height="18">
+              <frame id="1335:5941" name="Container" x="0" y="1" width="16" height="16">
+                <vector id="1335:5942" name="Icon" x="0" y="0" width="16" height="16" />
+              </frame>
+              <text id="1335:5943" name="Text" x="22" y="0" width="83.66000366210938" height="18" />
+            </frame>
+            <frame id="1335:5944" name="Container" x="121.6500015258789" y="0" width="42.15999984741211" height="18">
+              <text id="1335:5945" name="Text" x="0" y="0" width="42.15999984741211" height="18" />
+            </frame>
+          </frame>
+        </frame>
+      </frame>
+    </frame>
+  </frame>
+</frame>
+IMPORTANT: After you call this tool, you MUST call get_design_context if trying to implement the design, since this tool only returns metadata. If you do not call get_design_context, the agent will not be able to implement the design.
+IMPORTANT: Inform the user that

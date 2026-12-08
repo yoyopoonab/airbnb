@@ -5,46 +5,99 @@
   gap: calc(var(--spacing) * 1);
   font-family: var(--font-sans);
   font-size: var(--text-body-2);
-  line-height: var(--leading-normal);
-  color: var(--color-primary);
+  font-weight: 590;
+  line-height: 100%;
   text-decoration: none;
   text-underline-offset: calc(var(--spacing) * 0.75);
   border-radius: var(--radius-sm);
   cursor: pointer;
+  border: 2px solid transparent;
+  padding: 2px;
+  transition: border-color 0.15s ease;
 }
 
-.ds-link--md {
-  font-size: var(--text-body-1);
+/* Subtle Link: Black text */
+.ds-link--subtle {
+  color: var(--color-text);
 }
 
-.ds-link:hover {
-  color: var(--color-primary-hover);
+.ds-link--subtle:hover {
   text-decoration: underline;
 }
 
-.ds-link:active {
-  color: var(--color-primary-active);
-}
-
-/* 문장 속 링크는 색만으로 구분되지 않게 늘 밑줄을 긋는다(WCAG 1.4.1). */
-.ds-link--inline {
-  display: inline;
-  font-size: inherit;
+/* Legal Link: Blue underlined text */
+.ds-link--legal {
+  color: var(--color-info);
   text-decoration: underline;
 }
 
-.ds-link:focus-visible {
-  outline: var(--border-width-thick) solid var(--color-primary);
-  outline-offset: var(--border-width-thin);
+.ds-link--legal:hover {
+  text-decoration: underline;
 }
 
-.ds-link--disabled,
-.ds-link--disabled:hover {
-  color: var(--color-text-disabled);
+/* Pill Link: Button-style with border */
+.ds-link--pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: calc(var(--spacing) * 1.75) calc(var(--spacing) * 4.25);
+  border: 1px solid var(--color-text);
+  border-radius: 9999px;
+  background: var(--color-bg);
+  color: var(--color-text);
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 16px;
+  letter-spacing: 0.2px;
   text-decoration: none;
-  cursor: not-allowed;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-standard), color var(--duration-fast) var(--ease-standard);
 }
 
+.ds-link--pill:hover {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.ds-link--pill:active {
+  background: var(--color-shade-02);
+  color: var(--color-bg);
+}
+
+.ds-link--pill:focus-visible {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+/* Storybook state visualization classes */
+.ds-link--hover-state.ds-link--pill {
+  background: var(--color-text);
+  color: var(--color-bg);
+}
+
+.ds-link--pressed-state.ds-link--pill {
+  background: var(--color-shade-02);
+  color: var(--color-bg);
+}
+
+.ds-link--focus-state.ds-link--pill {
+  outline: 2px solid var(--color-text);
+  outline-offset: 2px;
+}
+
+/* Focus state: Single border ring around text (Figma right column) */
+.ds-link:focus-visible,
+.ds-link[data-focused="true"] {
+  border-color: currentColor;
+  border-radius: 6px;
+}
+
+/* Icon (right arrow) */
+.ds-link__icon {
+  flex: none;
+}
+
+/* External link icon */
 .ds-link__external {
   flex: none;
 }

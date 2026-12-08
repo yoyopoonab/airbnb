@@ -13,12 +13,12 @@
   ],
   "counts": {
     "primitive": 20,
-    "layout": 45,
+    "layout": 75,
     "semantic": 16
   },
   "bySource": {
-    "declared": 46,
-    "synthesized": 19,
+    "declared": 77,
+    "synthesized": 18,
     "human": 16
   },
   "reviewThreshold": 0.6,
@@ -106,15 +106,6 @@
     },
     {
       "name": "standard",
-      "layer": "layout",
-      "confidence": 0.3,
-      "reason": {
-        "ko": "기본 layout 보충",
-        "en": "Filled default layout value"
-      }
-    },
-    {
-      "name": "sans",
       "layer": "layout",
       "confidence": 0.3,
       "reason": {
@@ -229,13 +220,76 @@
         "ko": "텍스트 스타일 \"Body Copy/13pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
         "en": "The line-height unit of text style \"Body Copy/13pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
       }
+    },
+    {
+      "name": "type-body-copy-14pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/14pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/14pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-16pt-regular-underlined",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/16pt Regular Underlined\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/16pt Regular Underlined\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-16pt-regular",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/16pt Regular\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/16pt Regular\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-header-22pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Header/22pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Header/22pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-mirco-text-10pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Mirco Text/10pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Mirco Text/10pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-14pt-semibold",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/14pt Semibold\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/14pt Semibold\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
+    },
+    {
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "layer": "layout",
+      "confidence": 0.5,
+      "reason": {
+        "ko": "텍스트 스타일 \"Body Copy/12pt Semibold Underlined\" 의 줄높이 단위를 알 수 없어 줄높이는 넣지 않았습니다(퍼센트인지 픽셀인지 확인할 단위가 없습니다. 값 크기만으로 추측하지 않습니다.).",
+        "en": "The line-height unit of text style \"Body Copy/12pt Semibold Underlined\" is unknown, so no line height was added (No unit says whether it is a percent or pixels. The size of the number alone is not used to guess.)."
+      }
     }
   ],
   "studentPalette": true,
   "missingRoles": [],
   "figma": {
     "fileKey": "tpCBuf109h7riBcXOw0mHm",
-    "importedAt": "2026-11-19T10:10:18.159Z",
+    "importedAt": "2026-12-07T14:18:49.775Z",
     "variables": [
       {
         "figma": "Shade 01",
@@ -825,6 +879,21 @@
     },
     {
       "layer": "layout",
+      "category": "SHADOW",
+      "name": "elevation-03",
+      "cssVar": "--shadow-elevation-03",
+      "value": "0px 6px 16px 0px #0000001F",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
       "category": "GRADIENT",
       "name": "primary-buttons-1",
       "cssVar": "--gradient-primary-buttons-1",
@@ -904,6 +973,21 @@
       "name": "primary-buttons-6",
       "cssVar": "--gradient-primary-buttons-6",
       "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 91 48' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(9.4599 -5.2201e-7 9.8964e-7 67.85 -3.5989 48)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "기존/가져온 비색상 layout 값",
+        "en": "Existing or imported non-color layout value"
+      }
+    },
+    {
+      "layer": "layout",
+      "category": "GRADIENT",
+      "name": "card-1",
+      "cssVar": "--gradient-card-1",
+      "value": "url(\"data:image/svg+xml;utf8,<svg viewBox='0 0 325 51' xmlns='http://www.w3.org/2000/svg' preserveAspectRatio='none'><rect x='0' y='0' height='100%' width='100%' fill='url(%23grad)' opacity='1'/><defs><radialGradient id='grad' gradientUnits='userSpaceOnUse' cx='0' cy='0' r='10' gradientTransform='matrix(33.785 -5.5463e-7 0.0000035344 72.091 -12.853 51)'><stop stop-color='rgba(211,55,83,1)' offset='0'/><stop stop-color='rgba(209,54,96,1)' offset='0.52835'/><stop stop-color='rgba(199,45,101,1)' offset='1'/></radialGradient></defs></svg>\")",
       "hex": null,
       "ref": null,
       "source": "declared",
@@ -1068,14 +1152,14 @@
       "category": "FONT_FAMILY",
       "name": "sans",
       "cssVar": "--font-sans",
-      "value": "system-ui, -apple-system, 'Segoe UI', sans-serif",
+      "value": "\"SF Pro\", system-ui, -apple-system, 'Segoe UI', sans-serif",
       "hex": null,
       "ref": null,
-      "source": "synthesized",
-      "confidence": 0.3,
+      "source": "declared",
+      "confidence": 1,
       "reason": {
-        "ko": "기본 layout 보충",
-        "en": "Filled default layout value"
+        "ko": "학생 승인 글자 선택: Body Copy/14pt Regular / System font → SF Pro",
+        "en": "Text style chosen in the student's approved plan: Body Copy/14pt Regular / System font → SF Pro"
       }
     },
     {
@@ -1453,6 +1537,454 @@
         "en": "Figma text style \"Body Copy/13pt Semibold\""
       },
       "typeScale": "body-copy-13pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--text-type-body-copy-14pt-regular",
+      "value": "14px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--font-weight-type-body-copy-14pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--font-type-body-copy-14pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-14pt-regular",
+      "cssVar": "--tracking-type-body-copy-14pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Regular\"",
+        "en": "Figma text style \"Body Copy/14pt Regular\""
+      },
+      "typeScale": "body-copy-14pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--text-type-body-copy-16pt-regular-underlined",
+      "value": "16px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--font-weight-type-body-copy-16pt-regular-underlined",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--font-type-body-copy-16pt-regular-underlined",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-16pt-regular-underlined",
+      "cssVar": "--tracking-type-body-copy-16pt-regular-underlined",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular Underlined\"",
+        "en": "Figma text style \"Body Copy/16pt Regular Underlined\""
+      },
+      "typeScale": "body-copy-16pt-regular-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--text-type-body-copy-16pt-regular",
+      "value": "16px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--font-weight-type-body-copy-16pt-regular",
+      "value": "400",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--font-type-body-copy-16pt-regular",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-16pt-regular",
+      "cssVar": "--tracking-type-body-copy-16pt-regular",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/16pt Regular\"",
+        "en": "Figma text style \"Body Copy/16pt Regular\""
+      },
+      "typeScale": "body-copy-16pt-regular"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--text-type-header-22pt-semibold",
+      "value": "22px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--font-weight-type-header-22pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--font-type-header-22pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-header-22pt-semibold",
+      "cssVar": "--tracking-type-header-22pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Header/22pt Semibold\"",
+        "en": "Figma text style \"Header/22pt Semibold\""
+      },
+      "typeScale": "header-22pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--text-type-mirco-text-10pt-semibold",
+      "value": "10px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--font-weight-type-mirco-text-10pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--font-type-mirco-text-10pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-mirco-text-10pt-semibold",
+      "cssVar": "--tracking-type-mirco-text-10pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Mirco Text/10pt Semibold\"",
+        "en": "Figma text style \"Mirco Text/10pt Semibold\""
+      },
+      "typeScale": "mirco-text-10pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--text-type-body-copy-14pt-semibold",
+      "value": "14px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--font-weight-type-body-copy-14pt-semibold",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--font-type-body-copy-14pt-semibold",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-14pt-semibold",
+      "cssVar": "--tracking-type-body-copy-14pt-semibold",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/14pt Semibold\"",
+        "en": "Figma text style \"Body Copy/14pt Semibold\""
+      },
+      "typeScale": "body-copy-14pt-semibold"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_SIZE",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--text-type-body-copy-12pt-semibold-underlined",
+      "value": "12px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_WEIGHT",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--font-weight-type-body-copy-12pt-semibold-underlined",
+      "value": "590",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "FONT_FAMILY",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--font-type-body-copy-12pt-semibold-underlined",
+      "value": "\"SF Pro\", var(--font-sans)",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
+    },
+    {
+      "layer": "layout",
+      "category": "LETTER_SPACING",
+      "name": "type-body-copy-12pt-semibold-underlined",
+      "cssVar": "--tracking-type-body-copy-12pt-semibold-underlined",
+      "value": "0px",
+      "hex": null,
+      "ref": null,
+      "source": "declared",
+      "confidence": 1,
+      "reason": {
+        "ko": "Figma 텍스트 스타일 \"Body Copy/12pt Semibold Underlined\"",
+        "en": "Figma text style \"Body Copy/12pt Semibold Underlined\""
+      },
+      "typeScale": "body-copy-12pt-semibold-underlined"
     },
     {
       "layer": "semantic",

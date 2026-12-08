@@ -3,23 +3,24 @@
   font-family: var(--font-sans);
 }
 
-.ds-text--body {
-  font-size: var(--text-body-1);
-  font-weight: var(--font-weight-regular);
-  line-height: var(--leading-normal);
-}
+/* Sizes */
+.ds-text--micro { font-size: 10px; }
+.ds-text--body-xs { font-size: 12px; }
+.ds-text--body-sm { font-size: 13px; }
+.ds-text--body-md { font-size: 14px; }
+.ds-text--body-lg { font-size: 16px; }
+.ds-text--body-xl { font-size: 18px; }
+.ds-text--body-2xl { font-size: 18px; line-height: 24px; }
+.ds-text--header { font-size: 22px; }
 
-.ds-text--body-sm {
-  font-size: var(--text-body-2);
-  font-weight: var(--font-weight-regular);
-  line-height: var(--leading-normal);
-}
+/* Weights */
+.ds-text--regular { font-weight: 400; }
+.ds-text--medium { font-weight: 510; }
+.ds-text--semibold { font-weight: 590; }
 
-.ds-text--title {
-  font-size: var(--text-title);
-  font-weight: var(--font-weight-medium);
-  line-height: var(--leading-tight);
-}
+/* Decoration */
+.ds-text--underline { text-decoration: underline; }
 
+/* Tones */
 .ds-text--default { color: var(--color-text); }
 .ds-text--secondary { color: var(--color-text-secondary); }

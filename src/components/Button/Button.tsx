@@ -3,7 +3,7 @@ import type { ButtonHTMLAttributes, ReactNode } from "react";
 import "./Button.css";
 
 export type ButtonVariant = "primary" | "secondary" | "outline" | "tertiary";
-export type ButtonSize = "full" | "small";
+export type ButtonSize = "l" | "m" | "s";
 
 export interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
   /** Figma: Type */

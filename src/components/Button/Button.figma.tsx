@@ -13,8 +13,9 @@ figma.connect(Button, "https://www.figma.com/design/SAMPLEKEY123/?node-id=0-4856
       "Tertiary": "tertiary",
     }),
     size: figma.enum("Size", {
-      "Full Width": "full",
-      "Small": "small",
+      "Large": "l",
+      "Medium": "m",
+      "Small": "s",
     }),
     hasIcon: figma.boolean("Has icon"),
     children: figma.string("Label"),

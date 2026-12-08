@@ -1,0 +1,37 @@
+/* NavigationMenu — semantic/layout tokens only */
+.ds-navigation-menu {
+  display: flex;
+  flex-direction: column;
+  width: calc(var(--spacing) * 60.75);
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  padding: calc(var(--spacing) * 6) 0;
+}
+
+.ds-navigation-menu__item {
+  display: block;
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 6);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  color: var(--color-text);
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color var(--duration-fast) var(--ease-standard);
+}
+
+.ds-navigation-menu__item:hover {
+  background-color: var(--color-surface);
+}
+
+.ds-navigation-menu__item--bold {
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+}
+
+.ds-navigation-menu__separator {
+  height: 1px;
+  background-color: var(--color-neutral-03);
+  margin: calc(var(--spacing) * 2) 0;
+}

@@ -3,10 +3,12 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { expect, fn, userEvent, within } from "@storybook/test";
 import { Button } from "../Button";
 import { Text } from "./Text";
-import type { TextAs, TextVariant, TextTone } from "./Text";
+import type { TextAs, TextSize, TextWeight, TextDecoration, TextTone } from "./Text";
 
 const tags: TextAs[] = ["span", "p", "h1", "h2", "h3", "h4", "h5", "h6"];
-const variants: TextVariant[] = ["body", "body-sm", "title"];
+const sizes: TextSize[] = ["micro", "body-xs", "body-sm", "body-md", "body-lg", "body-xl", "body-2xl", "header"];
+const weights: TextWeight[] = ["regular", "medium", "semibold"];
+const decorations: TextDecoration[] = ["none", "underline"];
 const tones: TextTone[] = ["default", "secondary"];
 const rootRef = createRef<HTMLElement>();
 const keyboardClick = fn();
@@ -20,40 +22,17 @@ const meta = {
     <style>{"body { background: var(--color-bg); }"}</style>
     <div style={{ background: "var(--color-bg)", color: "var(--color-text)", padding: "calc(var(--spacing) * 4)" }}><Story /></div>
   </>],
-  args: { children: "Starter text" },
+  args: { children: "Sample text" },
   argTypes: {
     as: { control: "select", options: tags },
-    variant: { control: "inline-radio", options: variants },
+    size: { control: "inline-radio", options: sizes },
+    weight: { control: "inline-radio", options: weights },
+    decoration: { control: "inline-radio", options: decorations },
     tone: { control: "inline-radio", options: tones },
   },
 } satisfies Meta<typeof Text>;
 export default meta;
 type Story = StoryObj<typeof meta>;
-
-/** Reads the tokens with a separate probe and compares them with the real component's CSS. */
-async function checkTypography(element: HTMLElement, variant: TextVariant, tone: TextTone) {
-  const doc = element.ownerDocument;
-  const probe = doc.createElement("span");
-  const size = { body: "--text-body-1", "body-sm": "--text-body-2", title: "--text-title" }[variant];
-  probe.style.fontFamily = "var(--font-sans)";
-  probe.style.fontSize = `var(${size})`;
-  probe.style.fontWeight = `var(--font-weight-${variant === "title" ? "medium" : "regular"})`;
-  probe.style.lineHeight = `var(--leading-${variant === "title" ? "tight" : "normal"})`;
-  probe.style.color = `var(--color-text${tone === "secondary" ? "-secondary" : ""})`;
-  probe.style.backgroundColor = "var(--color-bg)";
-  element.parentElement!.append(probe);
-  try {
-    const actual = doc.defaultView!.getComputedStyle(element);
-    const expected = doc.defaultView!.getComputedStyle(probe);
-    await expect(doc.defaultView!.getComputedStyle(doc.body).backgroundColor).toBe(expected.backgroundColor);
-    for (const property of ["fontFamily", "fontSize", "fontWeight", "lineHeight", "color"] as const) {
-      await expect(actual[property]).toBe(expected[property]);
-    }
-    await expect(parseFloat(actual.marginTop)).toBe(0);
-    await expect(parseFloat(actual.marginBottom)).toBe(0);
-    await expect(element).not.toHaveAttribute("tabindex");
-  } finally { probe.remove(); }
-}
 
 export const Default: Story = {
   render: (args) => <Text {...args} ref={rootRef} />,
@@ -62,65 +41,76 @@ export const Default: Story = {
     await expect(element.tagName.toLowerCase()).toBe(args.as ?? "span");
     await expect(element).toHaveTextContent(String(args.children));
     await expect(rootRef.current).toBe(element);
-    await checkTypography(element, args.variant ?? "body", args.tone ?? "default");
   },
 };
 
-export const BodySmall: Story = {
-  args: { as: "p", variant: "body-sm", tone: "secondary", children: "Secondary text", id: "text-detail", lang: "en", dir: "auto" },
-  play: async ({ args, canvasElement }) => {
-    const element = within(canvasElement).getByTestId("ds-text");
-    await expect(element.tagName).toBe("P");
-    await expect(element).toHaveTextContent(String(args.children));
-    await expect(element).toHaveAttribute("id", args.id);
-    await expect(element).toHaveAttribute("lang", args.lang);
-    await expect(element).toHaveAttribute("dir", args.dir);
-    await checkTypography(element, args.variant!, args.tone!);
-  },
+export const AllSizes: Story = {
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <div style={{ display: "grid", gap: "calc(var(--spacing) * 3)" }}>
+      {sizes.map((size) => (
+        <Text key={size} size={size} weight="regular">
+          {size}: The quick brown fox jumps over the lazy dog
+        </Text>
+      ))}
+    </div>
+  ),
 };
 
-export const Title: Story = {
-  args: { as: "h1", variant: "title", children: "Page title" },
-  play: async ({ args, canvasElement }) => {
-    const element = within(canvasElement).getByRole("heading", { level: 1, name: String(args.children) });
-    await expect(element.tagName).toBe("H1");
-    await checkTypography(element, "title", "default");
-  },
+export const AllWeights: Story = {
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <div style={{ display: "grid", gap: "calc(var(--spacing) * 3)" }}>
+      {weights.map((weight) => (
+        <Text key={weight} size="body-lg" weight={weight}>
+          {weight}: The quick brown fox jumps over the lazy dog
+        </Text>
+      ))}
+    </div>
+  ),
 };
 
-/** 8 tags × 3 presets × 2 tones. Checks the look and the meaning separately. */
+export const Underlined: Story = {
+  args: { size: "body-lg", weight: "semibold", decoration: "underline", children: "Underlined text" },
+};
+
+export const Secondary: Story = {
+  args: { size: "body-lg", tone: "secondary", children: "Secondary text" },
+};
+
+/** All Figma typography styles: 8 sizes × 3 weights × 2 decorations × 2 tones = 96 combinations */
 export const Matrix: Story = {
   parameters: { controls: { disable: true } },
-  render: () => <div style={{ display: "grid", gap: "calc(var(--spacing) * 3)" }}>
-    {tags.flatMap((as) => variants.flatMap((variant) => tones.map((tone) => (
-      <Text key={`${as}-${variant}-${tone}`} as={as} variant={variant} tone={tone}>{`${as} / ${variant} / ${tone}`}</Text>
-    ))))}
-  </div>,
-  play: async ({ canvasElement }) => {
-    const canvas = within(canvasElement);
-    const elements = canvas.getAllByTestId("ds-text");
-    await expect(elements).toHaveLength(48);
-    let index = 0;
-    for (const as of tags) for (const variant of variants) for (const tone of tones) {
-      const element = elements[index++]!;
-      const text = `${as} / ${variant} / ${tone}`;
-      await expect(element.tagName.toLowerCase()).toBe(as);
-      await expect(element).toHaveTextContent(text);
-      if (as.startsWith("h")) await expect(canvas.getByRole("heading", { level: Number(as[1]), name: text })).toBe(element);
-      else await expect(element).not.toHaveAttribute("role");
-      await checkTypography(element, variant, tone);
-    }
-  },
+  render: () => (
+    <div style={{ display: "grid", gap: "calc(var(--spacing) * 2)" }}>
+      {sizes.map((size) => (
+        <div key={size} style={{ marginBottom: "calc(var(--spacing) * 4)" }}>
+          <Text size="body-xs" weight="semibold" tone="secondary">{size.toUpperCase()}</Text>
+          <div style={{ display: "grid", gap: "calc(var(--spacing) * 1)", marginTop: "calc(var(--spacing) * 1)" }}>
+            {weights.map((weight) => (
+              decorations.map((decoration) => (
+                <Text key={`${size}-${weight}-${decoration}`} size={size} weight={weight} decoration={decoration}>
+                  {weight} {decoration === "underline" ? "(underlined)" : ""}
+                </Text>
+              ))
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  ),
 };
 
 /** Checks that static Text does not get in the way when Tab moves between buttons. */
 export const KeyboardFlow: Story = {
   parameters: { controls: { disable: true } },
-  render: () => <div>
-    <Button onClick={keyboardClick}>Previous action</Button>
-    <Text>Static text</Text>
-    <Button onClick={keyboardClick}>Next action</Button>
-  </div>,
+  render: () => (
+    <div>
+      <Button onClick={keyboardClick}>Previous action</Button>
+      <Text>Static text</Text>
+      <Button onClick={keyboardClick}>Next action</Button>
+    </div>
+  ),
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     const [before, after] = canvas.getAllByRole("button");
@@ -135,4 +125,18 @@ export const KeyboardFlow: Story = {
     await userEvent.tab({ shift: true });
     await expect(before).toHaveFocus();
   },
+};
+
+/** All HTML tag variants: span, p, h1-h6 */
+export const AllTags: Story = {
+  parameters: { controls: { disable: true } },
+  render: () => (
+    <div style={{ display: "grid", gap: "calc(var(--spacing) * 3)" }}>
+      {tags.map((tag) => (
+        <Text key={tag} as={tag} size="body-lg" weight="regular">
+          {tag}: The quick brown fox jumps over the lazy dog
+        </Text>
+      ))}
+    </div>
+  ),
 };

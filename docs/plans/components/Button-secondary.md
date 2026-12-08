@@ -1,8 +1,8 @@
 ---
 kind: component
-component: Button
-revision: 3
-status: approved
+component: Button-secondary
+revision: 4
+status: review-required
 source_kind: figma
 source_url: https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=238-2188
 facts_complete: true

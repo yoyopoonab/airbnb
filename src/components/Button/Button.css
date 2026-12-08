@@ -22,7 +22,7 @@
   color: var(--color-on-primary);
 }
 
-.ds-button--primary.ds-button--full {
+.ds-button--primary.ds-button--l {
   width: calc(var(--spacing) * 130);
   min-height: calc(var(--spacing) * 12);
   padding: calc(var(--spacing) * 4) 0;
@@ -30,7 +30,14 @@
   font-weight: 590;
 }
 
-.ds-button--primary.ds-button--small {
+.ds-button--primary.ds-button--m {
+  min-height: calc(var(--spacing) * 12);
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
+  font-size: var(--text-type-body-copy-14pt-semibold);
+  font-weight: 590;
+}
+
+.ds-button--primary.ds-button--s {
   width: calc(var(--spacing) * 23);
   min-height: calc(var(--spacing) * 12);
   padding: calc(var(--spacing) * 4) 0;
@@ -43,7 +50,7 @@
   background-color: transparent;
 }
 
-.ds-button--primary.ds-button--small:hover:not(:disabled):not(.ds-button--loading) {
+.ds-button--primary.ds-button--s:hover:not(:disabled):not(.ds-button--loading) {
   background-image: var(--gradient-primary-buttons-2);
 }
 
@@ -52,7 +59,7 @@
   background-color: transparent;
 }
 
-.ds-button--primary.ds-button--small:active:not(:disabled):not(.ds-button--loading) {
+.ds-button--primary.ds-button--s:active:not(:disabled):not(.ds-button--loading) {
   background-image: var(--gradient-primary-buttons-4);
 }
 
@@ -83,12 +90,12 @@
   border-color: transparent;
 }
 
-.ds-button--secondary.ds-button--full {
+.ds-button--secondary.ds-button--l {
   width: calc(var(--spacing) * 130);
   min-height: calc(var(--spacing) * 12);
 }
 
-.ds-button--secondary.ds-button--small {
+.ds-button--secondary.ds-button--s {
   min-height: calc(var(--spacing) * 12);
   padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
 }
@@ -131,12 +138,12 @@
   color: var(--color-text);
 }
 
-.ds-button--tertiary.ds-button--full {
+.ds-button--tertiary.ds-button--l {
   width: calc(var(--spacing) * 130);
   min-height: calc(var(--spacing) * 12);
 }
 
-.ds-button--tertiary.ds-button--small {
+.ds-button--tertiary.ds-button--s {
   min-height: calc(var(--spacing) * 12);
   padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
 }
@@ -174,7 +181,7 @@
 .ds-button--primary:hover:not(:disabled) { background: var(--color-primary-hover); }
 .ds-button--primary:active:not(:disabled) { background: var(--color-primary-active); }
 
-.ds-button--small { min-height: calc(var(--spacing) * 12); }
+.ds-button--s { min-height: calc(var(--spacing) * 12); }
 
 .ds-button:focus-visible {
   outline: 2px solid var(--color-primary);

@@ -3,7 +3,9 @@ import type { ReactNode, Ref } from "react";
 import "./Text.css";
 
 export type TextAs = "span" | "p" | "h1" | "h2" | "h3" | "h4" | "h5" | "h6";
-export type TextVariant = "body" | "body-sm" | "title";
+export type TextSize = "micro" | "body-xs" | "body-sm" | "body-md" | "body-lg" | "body-xl" | "body-2xl" | "header";
+export type TextWeight = "regular" | "medium" | "semibold";
+export type TextDecoration = "none" | "underline";
 export type TextTone = "default" | "secondary";
 
 export interface TextProps {
@@ -11,8 +13,12 @@ export interface TextProps {
   children: ReactNode;
   /** Meaning in the document (which HTML tag is used, such as a paragraph or a heading). Independent of the visual preset. */
   as?: TextAs;
-  /** An approved combination of typography tokens. */
-  variant?: TextVariant;
+  /** Font size from Figma typography styles. */
+  size?: TextSize;
+  /** Font weight. */
+  weight?: TextWeight;
+  /** Text decoration (underline). */
+  decoration?: TextDecoration;
   /** Semantic color of the text. */
   tone?: TextTone;
   id?: string;
@@ -20,16 +26,25 @@ export interface TextProps {
   dir?: "ltr" | "rtl" | "auto";
 }
 
-/** Single source for static text and native headings. Starter spec Text revision 2. */
+/** Single source for static text and native headings. Supports all Figma typography styles. */
 export const Text = forwardRef<HTMLElement, TextProps>(function Text(
-  { children, as = "span", variant = "body", tone = "default", id, lang, dir },
+  { children, as = "span", size = "body-lg", weight = "regular", decoration = "none", tone = "default", id, lang, dir },
   ref,
 ) {
   const Tag = as;
-  // 공개 ref는 HTMLElement다. 닫힌 태그 집합은 모두 네이티브 HTMLElement다.
+  const classes = [
+    "ds-text",
+    `ds-text--${size}`,
+    `ds-text--${weight}`,
+    decoration === "underline" && "ds-text--underline",
+    `ds-text--${tone}`,
+  ]
+    .filter(Boolean)
+    .join(" ");
+  
   return (
     <Tag ref={ref as Ref<HTMLParagraphElement>} id={id} lang={lang} dir={dir}
-      className={`ds-text ds-text--${variant} ds-text--${tone}`} data-testid="ds-text">
+      className={classes} data-testid="ds-text">
       {children}
     </Tag>
   );

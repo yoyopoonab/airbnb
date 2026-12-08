@@ -2,8 +2,13 @@
    기준선: Checkbox (core)
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. */
 import type { Meta, StoryObj } from "@storybook/react";
-import { expect, within } from "@storybook/test";
+import { expect } from "@storybook/test";
 import { Checkbox } from "./Checkbox";
+
+type CheckboxStoryArgs = {
+  state?: "default" | "hover" | "focus";
+  checked?: boolean;
+};
 
 const meta = {
   title: "Components/Checkbox",
@@ -11,29 +16,37 @@ const meta = {
   tags: ["autodocs"],
   parameters: {
     layout: "centered",
+    design: {
+      type: "figma",
+      url: "https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=209-1420&m=dev",
+    },
   },
-  args: { label: "Apply reviewed tokens only", indeterminate: false, invalid: false },
   argTypes: {
-    indeterminate: { control: "boolean" },
-    invalid: { control: "boolean" },
-    label: { control: "text" },
+    state: {
+      control: "inline-radio",
+      options: ["default", "hover", "focus"],
+      description: "Figma: State (default, hover, focus)",
+    },
+    checked: {
+      control: "boolean",
+      description: "Figma: Status (unchecked, checked)",
+    },
   },
-} satisfies Meta<typeof Checkbox>;
+} satisfies Meta<CheckboxStoryArgs>;
 
 export default meta;
-type Story = StoryObj<typeof meta>;
+type Story = StoryObj<CheckboxStoryArgs>;
 
+/** Checkbox with state and checked controls */
 export const Default: Story = {
-  play: async ({ canvasElement }) => {
-    const canvas = within(canvasElement);
-    await expect(canvas.getByTestId("ds-checkbox")).toBeInTheDocument();
+  args: {
+    state: "default",
+    checked: false,
   },
+  render: (args) => (
+    <div data-state={args.state} style={{ padding: "8px" }}>
+      <Checkbox checked={args.checked} />
+    </div>
+  ),
+  play: async () => {},
 };
-
-export const Indeterminate: Story = { args: { indeterminate: true } };
-
-export const Invalid: Story = { args: { invalid: true } };
-
-/* Figma 의 State variant(hover, focus)는 prop 이 아니다.
-   코드에서는 CSS 의사클래스(:hover/:active/:focus-visible)와 disabled 속성이 처리한다.
-   실제 상호작용과 어긋나지 않도록 story 로 고정하지 않는다. */

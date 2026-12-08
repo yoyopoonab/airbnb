@@ -1,0 +1,78 @@
+/* MapChip — semantic/layout tokens only */
+.ds-map-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  padding: calc(var(--spacing) * 2) calc(var(--spacing) * 4);
+  border: 1px solid var(--color-neutral-03);
+  border-radius: calc(var(--spacing) * 25);
+  background-color: var(--color-surface);
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-type-body-copy-14pt-semibold);
+  line-height: 100%;
+  color: var(--color-text);
+  cursor: pointer;
+  transition: all 0.15s ease;
+  white-space: nowrap;
+  box-shadow: var(--shadow-md);
+}
+
+/* Hover state */
+.ds-map-chip:hover:not(:disabled):not(.ds-map-chip--pressed):not(.ds-map-chip--selected),
+.ds-map-chip--hover:not(:disabled) {
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  transform: scale(1.05);
+  box-shadow: var(--shadow-lg);
+}
+
+/* Pressed state */
+.ds-map-chip:active:not(:disabled):not(.ds-map-chip--selected),
+.ds-map-chip--pressed:not(:disabled) {
+  background-color: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-bg);
+  transform: scale(0.95);
+}
+
+/* Selected state */
+.ds-map-chip--selected {
+  background-color: var(--color-text);
+  border-color: var(--color-text);
+  color: var(--color-bg);
+  box-shadow: var(--shadow-md);
+}
+
+/* Viewed state */
+.ds-map-chip--viewed {
+  background-color: var(--color-neutral-02);
+  border-color: var(--color-neutral-03);
+  color: var(--color-text);
+  box-shadow: var(--shadow-md);
+}
+
+/* Favorited state */
+.ds-map-chip--favorited {
+  gap: calc(var(--spacing) * 1);
+}
+
+.ds-map-chip__heart {
+  flex: none;
+  width: calc(var(--spacing) * 4);
+  height: calc(var(--spacing) * 4);
+  color: var(--color-primary-01);
+}
+
+/* Disabled state */
+.ds-map-chip--disabled,
+.ds-map-chip:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Focus state */
+.ds-map-chip:focus-visible {
+  outline: none;
+  box-shadow: 0 0 0 calc(var(--spacing) * 0.5) var(--color-surface), 0 0 0 calc(var(--spacing) * 1) var(--color-text);
+}

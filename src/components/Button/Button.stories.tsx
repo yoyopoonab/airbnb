@@ -17,10 +17,10 @@ const meta = {
     design: { type: "figma", url: FIGMA_URL },
     docs: { description: { component: "A button that runs the main action. Use only one Primary button per screen." } },
   },
-  args: { variant: "primary", size: "full", hasIcon: false, loading: false, children: "Button", onClick: fn() },
+  args: { variant: "primary", size: "l", hasIcon: false, loading: false, children: "Button", onClick: fn() },
   argTypes: {
     variant: { control: "inline-radio", options: ["primary", "secondary", "outline", "tertiary"] },
-    size: { control: "inline-radio", options: ["full", "small"] },
+    size: { control: "inline-radio", options: ["l", "m", "s"] },
     hasIcon: { control: "boolean" },
     loading: { control: "boolean" },
     children: { control: "text" },
@@ -33,7 +33,7 @@ type Story = StoryObj<typeof meta>;
 export const Primary: Story = {
   args: {
     variant: "primary",
-    size: "small"
+    size: "s"
   },
   play: async ({ args, canvasElement }) => {
     const canvas = within(canvasElement);
@@ -43,7 +43,7 @@ export const Primary: Story = {
 };
 
 export const Focus: Story = {
-  args: { variant: "primary", size: "full" },
+  args: { variant: "primary", size: "l" },
   play: async ({ canvasElement }) => {
     const canvas = within(canvasElement);
     const button = canvas.getByTestId("ds-button");
@@ -53,26 +53,26 @@ export const Focus: Story = {
 };
 
 export const Secondary: Story = {
-  args: { variant: "secondary", size: "full" },
+  args: { variant: "secondary", size: "l" },
 };
 
 export const Outline: Story = {
-  args: { variant: "outline", size: "full" },
+  args: { variant: "outline", size: "l" },
 };
 
 export const Tertiary: Story = {
-  args: { variant: "tertiary", size: "full" },
+  args: { variant: "tertiary", size: "l" },
 };
 
 export const Disabled: Story = {
-  args: { variant: "primary", size: "full", disabled: true, children: "Button" },
+  args: { variant: "primary", size: "l", disabled: true, children: "Button" },
 };
 
 export const Loading: Story = {
-  args: { variant: "primary", size: "full", loading: true, children: "Button" },
+  args: { variant: "primary", size: "l", loading: true, children: "Button" },
 };
 
-export const HasIcon: Story = { args: { hasIcon: true, size: "full" } };
+export const HasIcon: Story = { args: { hasIcon: true, size: "l" } };
 
 /** Every Figma variant side by side, to compare with Figma — Type × Size. */
 export const Matrix: Story = {
@@ -81,7 +81,7 @@ export const Matrix: Story = {
     <div style={{ display: "grid", gap: 16 }}>
       {(["primary","secondary","outline","tertiary"] as const).map((variant) => (
         <div key={variant} style={{ display: "flex", gap: 12, alignItems: "center" }}>
-          {(["full","small"] as const).map((size) => (
+          {(["l","m","s"] as const).map((size) => (
             <Button key={size} {...args} variant={variant} size={size} />
           ))}
         </div>

@@ -195,9 +195,9 @@ export const InputContract: Story = {
 export const WithIconButton: Story = {
   parameters: { controls: { disable: true } },
   render: () => <div style={{ display: "flex", gap: "calc(var(--spacing) * 3)" }}>
-    {sizes.map((size) => <IconButton key={size} size={size} label={`Search ${size}`} icon={<Icon name="search" />} onClick={onClick} />)}
-    <IconButton disabled label="Search (disabled)" icon={<Icon name="search" />} onClick={onDisabledClick} />
-    <IconButton label="Next action" icon={<Icon name="add" />} onClick={onClick} />
+    <IconButton label="Search" icon="chevronRight" onClick={onClick} />
+    <IconButton disabled label="Search (disabled)" icon="chevronRight" onClick={onDisabledClick} />
+    <IconButton label="Next action" icon="arrowRight" onClick={onClick} />
   </div>,
   play: async ({ canvasElement }) => {
     onClick.mockClear();

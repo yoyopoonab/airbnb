@@ -1,0 +1,94 @@
+/* HostInfo — semantic/layout tokens only */
+.ds-host-info {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 6);
+  padding: calc(var(--spacing) * 6);
+  font-family: var(--font-sans);
+  width: 100%;
+  max-width: none;
+}
+
+/* Avatar */
+.ds-host-info__avatar {
+  flex-shrink: 0;
+  width: calc(var(--spacing) * 20);
+  height: calc(var(--spacing) * 20);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ds-host-info__avatar-img {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-full);
+  object-fit: cover;
+}
+
+.ds-host-info__avatar svg {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius-full);
+}
+
+/* Content */
+.ds-host-info__content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 2);
+  max-width: none;
+}
+
+.ds-host-info__header {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 3);
+  flex-wrap: wrap;
+}
+
+.ds-host-info__name {
+  font-size: var(--text-type-header-22pt-semibold);
+  font-weight: var(--font-weight-type-header-22pt-semibold);
+  line-height: calc(var(--spacing) * 7);
+  color: var(--color-text);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.ds-host-info__badge {
+  display: inline-flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 1);
+  padding: calc(var(--spacing) * 0.5) calc(var(--spacing) * 2);
+  background: var(--color-primary);
+  color: var(--color-bg);
+  border-radius: var(--radius-sm);
+  font-size: calc(var(--spacing) * 2.5);
+  font-weight: 600;
+  line-height: calc(var(--spacing) * 3);
+  white-space: nowrap;
+}
+
+.ds-host-info__summary {
+  font-size: var(--text-body-2);
+  font-weight: 400;
+  line-height: calc(var(--spacing) * 5);
+  color: var(--color-text-secondary);
+  margin: 0;
+  white-space: nowrap;
+}
+
+.ds-host-info__description {
+  font-size: var(--text-body-1);
+  font-weight: 400;
+  line-height: calc(var(--spacing) * 6);
+  color: var(--color-text);
+  margin: 0;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}

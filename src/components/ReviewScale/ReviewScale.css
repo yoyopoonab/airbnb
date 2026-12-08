@@ -1,0 +1,85 @@
+/* ReviewScale — semantic/layout tokens only */
+.ds-review-scale {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: calc(var(--spacing) * 8);
+  width: 100%;
+  max-width: calc(var(--spacing) * 211);
+  padding: calc(var(--spacing) * 6);
+  background: var(--color-surface);
+  border: var(--border-width-thin) solid var(--color-border);
+  border-radius: var(--radius-lg);
+  font-family: var(--font-sans);
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+/* Left side: Rating and description */
+.ds-review-scale__left {
+  display: flex;
+  align-items: center;
+  gap: calc(var(--spacing) * 5);
+  flex-shrink: 0;
+  min-width: 0;
+}
+
+.ds-review-scale__rating {
+  font-size: calc(var(--spacing) * 11);
+  font-weight: 700;
+  line-height: calc(var(--spacing) * 13);
+  letter-spacing: -0.75px;
+  color: var(--color-text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.ds-review-scale__description {
+  font-size: var(--text-body-2);
+  font-weight: 400;
+  line-height: calc(var(--spacing) * 5);
+  color: var(--color-text-secondary);
+  margin: 0;
+  max-width: calc(var(--spacing) * 83);
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Right side: 2x2 category grid */
+.ds-review-scale__categories {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: calc(var(--spacing) * 2) calc(var(--spacing) * 8);
+  width: calc(var(--spacing) * 72);
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.ds-review-scale__category-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: calc(var(--spacing) * 4);
+  min-width: 0;
+}
+
+.ds-review-scale__category-name {
+  font-size: calc(var(--spacing) * 3);
+  font-weight: 400;
+  line-height: calc(var(--spacing) * 4);
+  color: var(--color-text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ds-review-scale__category-score {
+  font-size: calc(var(--spacing) * 3);
+  font-weight: 600;
+  line-height: calc(var(--spacing) * 4);
+  letter-spacing: 0.2px;
+  color: var(--color-text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}

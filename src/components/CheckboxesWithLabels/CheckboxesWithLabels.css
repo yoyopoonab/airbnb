@@ -1,0 +1,59 @@
+/* CheckboxesWithLabels — semantic/layout tokens only */
+.ds-checkbox,
+.ds-checkboxes-with-labels {
+  display: flex;
+  align-items: flex-start;
+  gap: calc(var(--spacing) * 3);
+  cursor: pointer;
+}
+
+.ds-checkbox__text,
+.ds-checkboxes-with-labels__text {
+  display: flex;
+  flex-direction: column;
+  gap: calc(var(--spacing) * 1);
+  padding-top: 2px;
+}
+
+.ds-checkbox__label,
+.ds-checkboxes-with-labels__label {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-1);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  color: var(--color-text);
+  cursor: pointer;
+}
+
+.ds-checkbox__description,
+.ds-checkboxes-with-labels__description {
+  font-family: var(--font-sans);
+  font-size: var(--text-body-2);
+  font-weight: var(--font-weight-regular);
+  line-height: 100%;
+  color: var(--color-text-secondary);
+}
+
+/* Size variants */
+.ds-checkbox--sm .ds-checkbox__label,
+.ds-checkboxes-with-labels--sm .ds-checkboxes-with-labels__label {
+  font-size: var(--text-body-2);
+}
+
+.ds-checkbox--md .ds-checkbox__label,
+.ds-checkboxes-with-labels--md .ds-checkboxes-with-labels__label {
+  font-size: var(--text-body-1);
+}
+
+/* Hover state */
+.ds-checkbox:hover .ds-checkbox__box,
+.ds-checkboxes-with-labels:hover .ds-checkbox__box {
+  border-color: var(--color-text);
+}
+
+/* Focus state */
+.ds-checkbox:focus-within .ds-checkbox__box,
+.ds-checkboxes-with-labels:focus-within .ds-checkbox__box {
+  border-color: var(--color-text);
+  box-shadow: 0 0 0 calc(var(--spacing) * 0.5) var(--color-surface), 0 0 0 calc(var(--spacing) * 1) var(--color-text);
+}
