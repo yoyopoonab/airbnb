@@ -1,9 +1,9 @@
-<!-- @ds-generated 23926a70e7942e34 — `pnpm ds:gen` 이 만든 파일입니다.
+<!-- @ds-generated a7c3a85d45ca775f — `pnpm ds:gen` 이 만든 파일입니다.
    Made from the real public exports, starter baseline and student review versions
    직접 고치면 다음 생성 때 충돌로 보고되고 덮어쓰지 않습니다. -->
 # Parts catalog
 
-Schema: 1; Inventory: 5da21d787ea0c61dbf9fdfbfc1cc4638917daf79d1df6b99f422e1d24679491c; Tokens: a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c
+Schema: 1; Inventory: 7b6ece819cbd93fe918f33023680f4a266b64f72f1c1ac078ebca85f6013cedd; Tokens: a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c
 
 Look up parts: pnpm ds:catalog [part names...]. The command only reads the current code, starter baseline and student review records and works out the latest state.
 An unchanged starter part can use its full public API and shipped states. A changed part is blocked until the student checks it with pnpm ds:review <Name>; that approval is valid only for the recorded props/states. If only token values change after a student review, behavior approval still counts and visuals become needs_review. Do not use failed, unreadable or stale parts.
@@ -56,8 +56,8 @@ Role: Amenities component displaying property amenities in a 2-column grid. Uses
 Import: `import { Amenities } from "@/components/Amenities"`
 Source: `src/components/Amenities/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `title?: string`; default: `"What this place offers"`; Section title
@@ -75,7 +75,7 @@ Notes written in the code (not proof of review):
 > Uses Material Symbols for icons.
 
 Review scope: `[{"props":{},"states":["default","static"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, CustomAmenities; appearance:true; ","reviewedAt":"2026-12-07T22:19:25.881Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1367-4515"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, CustomAmenities; appearance:true; ","reviewedAt":"2026-12-08T23:49:22.943Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1367-4515"}}`
 Versions: `{"codeHash":"911f1267019e84ffdbf66ef33782e642d9155bf598b17fd075330e414b835301","cssHash":"f91be119a8f9cf6d27c5d428af0e59a7296f7828321ff2f221d3e95d1fd421bd","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -176,8 +176,8 @@ Role: Callout component for highlighted information boxes. Supports two variants
 Import: `import { Callout } from "@/components/Callout"`
 Source: `src/components/Callout/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `variant!: CalloutVariant`; default: `unknown`
@@ -201,7 +201,7 @@ Notes written in the code (not proof of review):
 > Supports two variants: property-highlight and cancelation.
 
 Review scope: `[{"props":{"variant":"property-highlight"},"states":["default","static"]},{"props":{"variant":"cancelation"},"states":["default","static"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: PropertyHighlight, Cancelation, Matrix, Matrix; appearance:true; ","reviewedAt":"2026-12-07T18:37:37.788Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=235-2641"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: PropertyHighlight, Cancelation, Matrix, Matrix; appearance:true; ","reviewedAt":"2026-12-08T23:49:43.343Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=235-2641"}}`
 Versions: `{"codeHash":"964494f2a2b5e8314efa1aba2f2d72985d9b52cc7f3bf142811ae43e43c776f8","cssHash":"22bb4c09dd06f3303b78a7d69ca945991ad1523e169f0ab9b62ca05eed20087d","dependencyHash":"4d5b602b40ed8c54e3b2396264ff3be0f4d285ed149a6c17767e41dd9d8d6b3c","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`, `src/components/CalloutIcon/CalloutIcon.css`, `src/components/CalloutIcon/CalloutIcon.tsx`, `src/components/CalloutIcon/index.ts`
 
@@ -310,9 +310,9 @@ Depends on: `pnpm-lock.yaml`
 Role: A checkbox for turning one option on or off.
 Import: `import { Checkbox } from "@/components/Checkbox"`
 Source: `src/components/Checkbox/index.ts`
-Status: stale; API: supported; Page use: blocked; Auto checks: not_run
-Reason: Starter part changed: codeHash, cssHash. The student must run pnpm ds:review Checkbox in a terminal.
-Behavior/structure/API: stale; Visual: stale
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 
@@ -324,8 +324,8 @@ Notes written in the code (not proof of review):
 > Uses the native `input[type=checkbox]` — the browser takes care of the keyboard (Space), form submission and what screen readers announce.
 > The ref points to the input (so a form library's register attaches to it directly).
 
-Review scope: `[]`
-Review evidence: `null`
+Review scope: `[{"props":{"checked":false},"states":["default","hover","focus"]}]`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-08T23:42:54.647Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Poon-Yan-Hei-Airbnb-UI-Kit--Copy-?node-id=209-1420"}}`
 Versions: `{"codeHash":"0afa92074f58b9d10f5c39ec252fb0886c8b8dd98a59c29e3df094d93c5d6b22","cssHash":"1756bf84ef79a3812b4ebaca925f8f3c66fc05e3321de16cf6b3c67929d2c468","dependencyHash":"d28f3440f310183a819dc02ba031561c15cf17c21b06138662b5b7e16f187b0b","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/refs.ts`
 
@@ -335,8 +335,8 @@ Role: Checkboxes with labels - A checkbox component with label and optional desc
 Import: `import { CheckboxesWithLabels } from "@/components/CheckboxesWithLabels"`
 Source: `src/components/CheckboxesWithLabels/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `label?: string`; default: `unknown`; Label text
@@ -350,7 +350,7 @@ Notes written in the code (not proof of review):
 > Matches Figma design node 209:1419.
 
 Review scope: `[{"props":{"size":"md","checked":false},"states":["default","hover","focus"]}]`
-Review evidence: `{"reviewer":"NATALIEBITCH","evidenceId":"Storybook: Default, WithLabels; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-07T18:27:27.402Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=209-1419"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, WithLabels; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-08T23:30:52.526Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=209-1419"}}`
 Versions: `{"codeHash":"410ef9f1638aa4cf166ba41e049dc0d3caa6ef1994ae0febd78b9394308d9253","cssHash":"8a9fad86abb8545932b4a8c52047a128917d60c55d32ab1fd1434dda543f40a3","dependencyHash":"d28f3440f310183a819dc02ba031561c15cf17c21b06138662b5b7e16f187b0b","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/refs.ts`
 
@@ -589,9 +589,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: A dropdown input field with optional label, icon, and loading state. Uses the native `input` element for proper form handling and accessibility.
 Import: `import { Dropdown } from "@/components/Dropdown"`
 Source: `src/components/Dropdown/index.ts`
-Status: stale; API: supported; Page use: blocked; Auto checks: not_run
-Reason: Starter part changed: codeHash, cssHash, dependencyHash. The student must run pnpm ds:review Dropdown in a terminal.
-Behavior/structure/API: stale; Visual: stale
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `label?: string`; default: `unknown`; Optional label text above the input
@@ -610,8 +610,8 @@ Notes written in the code (not proof of review):
 > A dropdown input field with optional label, icon, and loading state.
 > Uses the native `input` element for proper form handling and accessibility.
 
-Review scope: `[]`
-Review evidence: `null`
+Review scope: `[{"props":{"icon":false,"state":"default","disabled":false},"states":["default","hover","focus"]},{"props":{"icon":true,"state":"default","disabled":false},"states":["default","hover","focus"]}]`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, WithLabel, WithIcon; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-08T23:33:51.720Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=233-1865"}}`
 Versions: `{"codeHash":"c2f6009db9668f327ce3ab16dc9b1c75a989ce5b22427e925242f973f4f85ba1","cssHash":"fb42d4eb923aba7c186a32e56e99a6eed67f824259d7ad5cfe8074b591b609f3","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -694,8 +694,8 @@ Role: HostInfo component displaying host details with avatar, name, badge, and d
 Import: `import { HostInfo } from "@/components/HostInfo"`
 Source: `src/components/HostInfo/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `name?: string`; default: `"Claire Vance"`; Host name
@@ -711,7 +711,7 @@ Notes written in the code (not proof of review):
 > Horizontal layout: avatar on left, content on right.
 
 Review scope: `[{"props":{"isSuperhost":true},"states":["default","static"]},{"props":{"isSuperhost":false},"states":["default","static"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, RegularHost, CustomDescription; appearance:true; ","reviewedAt":"2026-12-07T22:18:54.765Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1367-4512"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, RegularHost, CustomDescription; appearance:true; ","reviewedAt":"2026-12-08T23:50:51.176Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1367-4512"}}`
 Versions: `{"codeHash":"6b0606a847a60440a117850dd36d15ac7b72d65d1df97f8815bd2a6706a553b1","cssHash":"c0e9a83ef599e23c101c54a370ab03bef63f439dda449fe503188998a6dc4d44","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -752,8 +752,8 @@ Role: Icon Button component matching Figma design with multiple icons and states
 Import: `import { IconButton } from "@/components/IconButton"`
 Source: `src/components/IconButton/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `variant?: IconButtonType`; default: `"secondary"`; Figma: Type - Primary (filled) or Secondary (outlined)
@@ -776,7 +776,7 @@ Notes written in the code (not proof of review):
 > Icon Button component matching Figma design with multiple icons and states
 
 Review scope: `[{"props":{"variant":"secondary","icon":"heart","size":"l","favourited":false},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","icon":"heart","size":"l","favourited":true},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","icon":"arrowRight","size":"l","favourited":false},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","icon":"chevronLeft","size":"l","favourited":false},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","icon":"chevronRight","size":"l","favourited":false},"states":["default","hover","active","focus"]},{"props":{"variant":"primary","icon":"user","size":"l","favourited":false},"states":["default","hover","active","focus"]},{"props":{"variant":"secondary","icon":"heart","size":"s","favourited":false},"states":["default","hover","active","focus"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: HeartDefault, HeartFavourited, ArrowRight, ChevronLeft, ChevronRight, PrimaryUser, Sizes, Sizes; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-07T18:36:12.018Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1313-2261"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: HeartDefault, HeartFavourited, ArrowRight, ChevronLeft, ChevronRight, PrimaryUser, Sizes, Sizes; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-08T23:51:16.073Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1313-2261"}}`
 Versions: `{"codeHash":"43556984c46290b99912e5fa19681db791538f3cb3a42b046072d1c498cf5468","cssHash":"7797652eadda3900a41600f481af652e6c15133c7f854b79e91291bf6d5062c6","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -880,9 +880,9 @@ Depends on: `pnpm-lock.yaml`
 Role: A text link. Use it only to go to another page — to run an action, use Button. Focus state shows a border around the text (via :focus-visible).
 Import: `import { Link } from "@/components/Link"`
 Source: `src/components/Link/index.ts`
-Status: stale; API: supported; Page use: blocked; Auto checks: not_run
-Reason: Starter part changed: codeHash, cssHash. The student must run pnpm ds:review Link in a terminal.
-Behavior/structure/API: stale; Visual: stale
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `variant?: LinkVariant`; default: `"subtle"`; Figma: Type — `subtle` is black text, `legal` is blue underlined text, `pill` is button-style
@@ -901,8 +901,8 @@ Notes written in the code (not proof of review):
 > A text link. Use it only to go to another page — to run an action, use Button.
 > Focus state shows a border around the text (via :focus-visible).
 
-Review scope: `[]`
-Review evidence: `null`
+Review scope: `[{"props":{"variant":"subtle","hasIcon":false,"external":false},"states":["default","hover","active","focus"]},{"props":{"variant":"subtle","hasIcon":true,"external":false},"states":["default","hover","active","focus"]},{"props":{"variant":"legal","hasIcon":false,"external":false},"states":["default","hover","active","focus"]},{"props":{"variant":"subtle","hasIcon":false,"external":true},"states":["default","hover","active","focus"]},{"props":{"variant":"legal","hasIcon":false,"external":true},"states":["default","hover","active","focus"]},{"props":{"variant":"pill","hasIcon":false,"external":false},"states":["default","hover","active","focus"]}]`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, Default, Default, Focus, Focus, Focus, External, External, Matrix, Matrix, Matrix, PillDefault; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-08T23:46:04.842Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=238-2309"}}`
 Versions: `{"codeHash":"82986bba4a1b2703c3f27c16b5a00a320f62db33f28615e7ffe037ee90333dba","cssHash":"741e0e38c9680d901fe4c759e6b8ba97ef5dc1436e5bd3573016a92876fdf600","dependencyHash":"dcda0b203f9ec5f15cd91deb26aba4eb696a7919d711208c24901dd43cf83894","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 
@@ -912,8 +912,8 @@ Role: LinkButton component - pill-shaped button with icon and text
 Import: `import { LinkButton } from "@/components/LinkButton"`
 Source: `src/components/LinkButton/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `icon?: LinkButtonIcon`; default: `unknown`; Icon to display
@@ -931,7 +931,7 @@ Notes written in the code (not proof of review):
 > LinkButton component - pill-shaped button with icon and text
 
 Review scope: `[{"props":{"icon":"grid"},"states":["default","hover","active","focus"]},{"props":{"icon":"share"},"states":["default","hover","active","focus"]},{"props":{"icon":"heart"},"states":["default","hover","active","focus"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: ShowAllPhotos, Share, Save, AllStates, AllStates, AllStates; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-07T18:41:24.195Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1362-4321"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: ShowAllPhotos, Share, Save, AllStates, AllStates, AllStates; appearance:true, pointer:true, keyboard:true; ","reviewedAt":"2026-12-08T23:53:34.260Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1362-4321"}}`
 Versions: `{"codeHash":"c89ae17374a5de5a53580c799476e80bffebb71ff828fd410c9ebdda00fa2bc8","cssHash":"bc79b2c24b90de14f04330c0a1a19693d56ffd53bf206b97cadd256a196b485e","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -1517,8 +1517,8 @@ Role: Review card component displaying user review with avatar, name, date, star
 Import: `import { ReviewCard } from "@/components/ReviewCard"`
 Source: `src/components/ReviewCard/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `avatarUrl?: string`; default: `unknown`
@@ -1532,7 +1532,7 @@ Notes written in the code (not proof of review):
 > Review card component displaying user review with avatar, name, date, star rating, and review text.
 
 Review scope: `[{"props":{},"states":["default","static"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, ShortReview, LongReview, ThreeStarRating, WithAvatar, AllVariants; appearance:true; ","reviewedAt":"2026-12-07T18:37:01.858Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1336-7309"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, ShortReview, LongReview, ThreeStarRating, WithAvatar, AllVariants; appearance:true; ","reviewedAt":"2026-12-08T23:51:49.564Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1336-7309"}}`
 Versions: `{"codeHash":"4aceee6f0a8be36c84b473e2a4c1b8e9365f852aaf0915d6182a33cced23819d","cssHash":"3604b6117e7e84bfa6f2147fcc4a15c2349a2ce67fef25d0dee8bc3c13034b9b","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -1542,8 +1542,8 @@ Role: ReviewScale component displaying overall rating and category scores. Horiz
 Import: `import { ReviewScale } from "@/components/ReviewScale"`
 Source: `src/components/ReviewScale/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `rating?: string`; default: `"4.9"`; Overall rating number
@@ -1562,7 +1562,7 @@ Notes written in the code (not proof of review):
 > Horizontal layout: large rating on left, 2x2 category grid on right.
 
 Review scope: `[{"props":{},"states":["default","static"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, CustomRating, PerfectScore; appearance:true; ","reviewedAt":"2026-12-07T22:22:18.714Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1367-4509"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, CustomRating, PerfectScore; appearance:true; ","reviewedAt":"2026-12-08T23:50:03.941Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1367-4509"}}`
 Versions: `{"codeHash":"aed624132bb93dfe4245f3ff2a396382d45a5be15836df042406235009d28c95","cssHash":"7fed2573442b8a28c87a37debad8f72c9f2ff059b74bcaaff06797c2455daf82","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -1867,8 +1867,8 @@ Role: Single source for static text and native headings. Supports all Figma typo
 Import: `import { Text } from "@/components/Text"`
 Source: `src/components/Text/index.ts`
 Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
-Reason: Can be used only within the reviewed scope; Token values changed: check the visuals again
-Behavior/structure/API: approved_scope; Visual: needs_review (check again)
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `children!: ReactNode`; default: `unknown`; The text to show. Give headings meaningful text.
@@ -1894,7 +1894,7 @@ Notes written in the code (not proof of review):
 > Single source for static text and native headings. Supports all Figma typography styles.
 
 Review scope: `[{"props":{"as":"span","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"micro","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-xs","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-sm","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-md","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-xl","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-2xl","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"header","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-lg","weight":"medium","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-lg","weight":"semibold","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-lg","weight":"semibold","decoration":"underline","tone":"default"},"states":["default","static"]},{"props":{"as":"span","size":"body-lg","weight":"regular","decoration":"none","tone":"secondary"},"states":["default","static"]},{"props":{"as":"p","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"h1","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"h2","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"h3","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"h4","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"h5","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]},{"props":{"as":"h6","size":"body-lg","weight":"regular","decoration":"none","tone":"default"},"states":["default","static"]}]`
-Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllWeights, AllWeights, AllWeights, Underlined, Secondary, KeyboardFlow, AllTags, AllTags, AllTags, AllTags, AllTags, AllTags, AllTags, AllTags; appearance:true; ","reviewedAt":"2026-12-07T19:35:35.539Z","source":{"kind":"spec","ref":"docs/plans/components/Text.md#revision-2"}}`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllSizes, AllWeights, AllWeights, AllWeights, Underlined, Secondary, KeyboardFlow, AllTags, AllTags, AllTags, AllTags, AllTags, AllTags, AllTags, AllTags; appearance:true; ","reviewedAt":"2026-12-08T23:50:27.211Z","source":{"kind":"spec","ref":"docs/plans/components/Text.md#revision-2"}}`
 Versions: `{"codeHash":"9bcb89d2b58523a6839997a3ec93180daf433f934026b1aebbba3b01f2603be0","cssHash":"c92931c94c05c69c3d6aab16b71da44cc99d93ce4980af5bf1db7e3a75e5666c","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
@@ -2121,9 +2121,9 @@ Depends on: `pnpm-lock.yaml`, `src/lib/i18n.tsx`
 Role: Tooltip component showing a dropdown menu with items
 Import: `import { Tooltip } from "@/components/Tooltip"`
 Source: `src/components/Tooltip/index.ts`
-Status: stale; API: supported; Page use: blocked; Auto checks: not_run
-Reason: Starter part changed: codeHash, cssHash. The student must run pnpm ds:review Tooltip in a terminal.
-Behavior/structure/API: stale; Visual: stale
+Status: approved_scope; API: supported; Page use: reviewed scope only; Auto checks: not_run
+Reason: Can be used only within the reviewed scope
+Behavior/structure/API: approved_scope; Visual: approved_scope
 
 ### Public props (! = required, ? = optional)
 - `items?: TooltipItem[]`; default: `unknown (dynamic expression)`; Menu items to display
@@ -2137,8 +2137,8 @@ export interface TooltipItem { label: string; onClick?: () => void; }
 Notes written in the code (not proof of review):
 > Tooltip component showing a dropdown menu with items
 
-Review scope: `[]`
-Review evidence: `null`
+Review scope: `[{"props":{},"states":["default","hover","active"]}]`
+Review evidence: `{"reviewer":"natalie","evidenceId":"Storybook: Default, AllStates; appearance:true, pointer:true; ","reviewedAt":"2026-12-08T23:34:29.160Z","source":{"kind":"figma","ref":"https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=1335-6263"}}`
 Versions: `{"codeHash":"329a014fdeb92ad84a126ccb46bd5521ae200b87e4d5043e200507b83ff99730","cssHash":"ffd5b404037174774e0302a70442e6a5d38c60ae201d0e64c31ccd12e86ea2be","dependencyHash":"46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de","tokensHash":"a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"}`
 Depends on: `pnpm-lock.yaml`
 
