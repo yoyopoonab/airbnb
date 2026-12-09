@@ -132,6 +132,7 @@
 .ds-search-pill-expanded__field {
   display: flex;
   flex-direction: column;
+  align-items: flex-start;
   gap: calc(var(--spacing) * 1);
   padding: calc(var(--spacing) * 3.5) calc(var(--spacing) * 6);
   background: none;

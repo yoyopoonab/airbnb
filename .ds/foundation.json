@@ -2156,9 +2156,9 @@
       "category": "COLOR",
       "name": "on-primary",
       "cssVar": "--color-on-primary",
-      "value": "var(--color-shade-01)",
-      "hex": "#FFFFFF",
-      "ref": "shade-01",
+      "value": "var(--color-shade-02)",
+      "hex": "#222222",
+      "ref": "shade-02",
       "source": "human",
       "confidence": 1,
       "reason": {

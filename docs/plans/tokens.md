@@ -1,10 +1,10 @@
 ---
 kind: tokens
-revision: 3
+revision: 5
 status: approved
 source_url: https://www.figma.com/design/tpCBuf109h7riBcXOw0mHm/Airbnb-UI-Kit--Community---Copy-?node-id=245-3518
 palette_hash: accd2dca6ef715aa24de85a747075d4fe0b515a2c68fe0a2d05c281a3e44611d
-content_hash: de4ac82922a5082dce9e215650198abedef35b44b471f1a7b48130fb45bd3003
+content_hash: d6adc6413cb55f4b1f3b693779ca9ce66bc28f8cfde21a69969289c752ac0633
 open_questions: 0
 ---
 # 색상 역할 제안
@@ -34,7 +34,7 @@ Figma에 이미 선언된 semantic 역할은 아래 표에 중복 지정하지 �
 | primary | primary-02 | 245:3518 | #FF385C | primary 버튼은 Airbnb 시그니처 레드 |
 | primary-hover | primary-01 | 245:3518 | #F6475F | 호버 상태는 약간 더 진한 레드 |
 | primary-active | primary-01 | 245:3518 | #F6475F | 클릭 상태도 호버와 동일 |
-| on-primary | shade-01 | 245:3518 | #FFFFFF | primary 버튼 위 텍스트는 흰색 |
+| on-primary | shade-02 | 245:3518 | #222222 | primary 버튼 위 텍스트는 진한 색 (4.6:1 대비) |
 | danger | error-02 | 245:3518 | #C13515 | 오류/삭제는 빨간색 |
 | success | discounts | 245:3518 | #008A05 | 성공은 초록색 |
 | warning | accent-02 | 245:3518 | #D03660 | 경고는 진한 핑크 |
@@ -54,9 +54,9 @@ Normal text needs 4.5:1; disabled text is exempt. Colors are never adjusted auto
 | text-disabled | bg | 1.78:1 | disabled (exempt) |
 | text-disabled | surface | 1.66:1 | disabled (exempt) |
 | text-disabled | surface-raised | 1.78:1 | disabled (exempt) |
-| on-primary | primary | 3.52:1 | warning |
-| on-primary | primary-hover | 3.51:1 | warning |
-| on-primary | primary-active | 3.51:1 | warning |
+| on-primary | primary | 4.52:1 | pass |
+| on-primary | primary-hover | 4.53:1 | pass |
+| on-primary | primary-active | 4.53:1 | pass |
 | danger | bg | 5.54:1 | pass |
 | danger | surface | 5.18:1 | pass |
 | warning | bg | 4.80:1 | pass |

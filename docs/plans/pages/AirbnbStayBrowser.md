@@ -1,7 +1,7 @@
 ---
 kind: page
 site: AirbnbStayBrowser
-revision: 26
+revision: 29
 status: approved
 source_ref: my-docs/specs/plan.md; my-website/figma/Home.png; my-website/figma/ListingDetail.png
 facts_complete: true
@@ -101,9 +101,9 @@ open_questions: 0
     },
     "Navigation": {
       "codeHash": "3e1e0eca7da1d27c4d52735d6ddb1c50f791cacd5744786b286bed9c3da4368a",
-      "cssHash": "d92fffdda3fce2809468004dd869c739595b5cf5bd1e69e51db24cc777bbe614",
+      "cssHash": "f20535c84ec61ea37323cae79f8b3741994f703549b767089a706836944c429e",
       "dependencyHash": "46420e41e0ef48b3a83d591c9b1237dea688ebde6250f08e1207346f503425de",
-      "tokensHash": "a56608df88f97de72f674cfc748ddf5a139b30bfe906db1d4007b34eb716be5c"
+      "tokensHash": "ee53263df4f3b06789489acec49d436289becb7fec33590fa03cd557ca7325e8"
     }
   },
   "pages": [
