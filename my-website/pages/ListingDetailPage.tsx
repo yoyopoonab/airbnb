@@ -200,6 +200,11 @@ export default function ListingDetailPage({ onNavigateHome }: ListingDetailPageP
   const [canScrollLeft, setCanScrollLeft] = useState(false);
   const [canScrollRight, setCanScrollRight] = useState(true);
   const lastScrollY = useRef(0);
+  const [favorites, setFavorites] = useState<Record<string, boolean>>({});
+
+  const toggleFavorite = (id: string) => {
+    setFavorites((prev) => ({ ...prev, [id]: !prev[id] }));
+  };
 
   // Gallery photos
   const galleryPhotos = [
@@ -634,12 +639,31 @@ export default function ListingDetailPage({ onNavigateHome }: ListingDetailPageP
           </div>
 
           <div className="explore-scroll-track" ref={exploreRef} onScroll={updateExploreScrollState}>
-            {MORE_TO_EXPLORE.map((story) => (
+            {MORE_TO_EXPLORE.map((story) => {
+              const isFav = Boolean(favorites[story.id]);
+              return (
               <article key={story.id} className="explore-scroll-card">
-                <div className="explore-card-media" style={{ backgroundImage: `url(${story.image})`, backgroundSize: 'cover', backgroundPosition: 'center' }} />
+                <div className="explore-card-media" style={{ '--bg-image': `url(${story.image})` } as React.CSSProperties}>
+                  <button
+                    type="button"
+                    className="heart-btn"
+                    onClick={(e) => { e.stopPropagation(); toggleFavorite(story.id); }}
+                    aria-label={isFav ? `Remove ${story.title} from saved` : `Save ${story.title}`}
+                  >
+                    <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+                      <path
+                        d="M8 14L7.03333 13.1333C5.91111 12.1222 4.98333 11.25 4.25 10.5167C3.51667 9.78333 2.93333 9.125 2.5 8.54167C2.06667 7.95833 1.76389 7.42222 1.59167 6.93333C1.41944 6.44444 1.33333 5.94444 1.33333 5.43333C1.33333 4.38889 1.68333 3.51667 2.38333 2.81667C3.08333 2.11667 3.95556 1.76667 5 1.76667C5.57778 1.76667 6.12778 1.88889 6.65 2.13333C7.17222 2.37778 7.62222 2.72222 8 3.16667C8.37778 2.72222 8.82778 2.37778 9.35 2.13333C9.87222 1.88889 10.4222 1.76667 11 1.76667C12.0444 1.76667 12.9167 2.11667 13.6167 2.81667C14.3167 3.51667 14.6667 4.38889 14.6667 5.43333C14.6667 5.94444 14.5806 6.44444 14.4083 6.93333C14.2361 7.42222 13.9333 7.95833 13.5 8.54167C13.0667 9.125 12.4833 9.78333 11.75 10.5167C11.0167 11.25 10.0889 12.1222 8.96667 13.1333L8 14V14Z"
+                        fill={isFav ? "#FF385C" : "none"}
+                        stroke={isFav ? "#FF385C" : "#222222"}
+                        strokeWidth="1.5"
+                      />
+                    </svg>
+                  </button>
+                </div>
                 <h3 className="explore-card-caption">{story.title}</h3>
               </article>
-            ))}
+              );
+            })}
           </div>
         </section>
       </main>

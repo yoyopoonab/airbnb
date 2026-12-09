@@ -902,7 +902,7 @@ a:hover {
 .circle-nav-btn {
   width: 32px;
   height: 32px;
-  border-radius: 50%;
+  border-radius: 9999px;
   border: 1px solid #b0b0b0;
   background: #ffffff;
   display: flex;
@@ -910,18 +910,16 @@ a:hover {
   justify-content: center;
   cursor: pointer;
   color: #222222;
-  transition: all 0.2s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .circle-nav-btn:hover:not(:disabled) {
   border-color: #222222;
   background-color: #f7f7f7;
-  transform: scale(1.1);
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
 }
 
 .circle-nav-btn:active:not(:disabled) {
-  transform: scale(1.05);
   background-color: #ebebeb;
 }
 
@@ -961,10 +959,19 @@ a:hover {
   border-radius: 12px;
   position: relative;
   overflow: hidden;
+}
+
+.explore-card-media::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image: var(--bg-image);
+  background-size: cover;
+  background-position: center;
   transition: transform 0.3s ease;
 }
 
-.explore-card-media:hover {
+.explore-card-media:hover::before {
   transform: scale(1.05);
 }
 
@@ -1191,7 +1198,7 @@ a:hover {
   transform: translateY(-50%);
   width: 48px;
   height: 48px;
-  border-radius: 50%;
+  border-radius: 9999px;
   background-color: rgba(255, 255, 255, 0.9);
   border: none;
   cursor: pointer;
@@ -1199,12 +1206,12 @@ a:hover {
   align-items: center;
   justify-content: center;
   z-index: 10;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: background-color 0.2s ease, box-shadow 0.2s ease;
 }
 
 .gallery-nav-btn:hover {
   background-color: #ffffff;
-  transform: translateY(-50%) scale(1.05);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
 }
 
 .gallery-nav-prev {

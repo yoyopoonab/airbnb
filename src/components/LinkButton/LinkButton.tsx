@@ -30,7 +30,7 @@ const icons: Record<LinkButtonIcon, ReactNode> = {
   ),
   heart: (
     <svg width="16" height="16" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-      <path d="M8 14s-5.5-3.5-5.5-7A2.5 2.5 0 018 5a2.5 2.5 0 015.5 2c0 3.5-5.5 7-5.5 7z" fill="var(--color-primary)" stroke="var(--color-primary)" strokeWidth="1.5" strokeLinejoin="round" />
+      <path d="M8 14s-5.5-3.5-5.5-7A2.5 2.5 0 018 5a2.5 2.5 0 015.5 2c0 3.5-5.5 7-5.5 7z" fill="currentColor" stroke="currentColor" strokeWidth="1.5" strokeLinejoin="round" />
     </svg>
   ),
 };
@@ -41,7 +41,7 @@ export function LinkButton({ icon, children, label, className, ...rest }: LinkBu
   const iconContent = icon ? icons[icon] : null;
 
   return (
-    <button className={classes} type="button" aria-label={label} {...rest}>
+    <button className={classes} type="button" aria-label={label} data-testid="ds-linkbutton" {...rest}>
       {iconContent && <span className="ds-linkbutton__icon">{iconContent}</span>}
       {children && <span className="ds-linkbutton__text">{children}</span>}
     </button>

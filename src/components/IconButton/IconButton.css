@@ -50,11 +50,11 @@
 }
 
 .ds-iconbutton--primary:hover:not(:disabled) {
-  background: var(--color-warning);
+  background: var(--color-primary-hover);
 }
 
 .ds-iconbutton--primary:active:not(:disabled) {
-  background: var(--color-danger);
+  background: var(--color-primary-active);
 }
 
 /* Secondary: white/light background with dark icon */
@@ -98,7 +98,7 @@
 
 /* Storybook state visualization classes */
 .ds-iconbutton--hover-state.ds-iconbutton--primary {
-  background: var(--color-warning);
+  background: var(--color-primary-hover);
 }
 
 .ds-iconbutton--hover-state.ds-iconbutton--secondary {
@@ -106,7 +106,7 @@
 }
 
 .ds-iconbutton--pressed-state.ds-iconbutton--primary {
-  background: var(--color-danger);
+  background: var(--color-primary-active);
 }
 
 .ds-iconbutton--pressed-state.ds-iconbutton--secondary {
@@ -119,9 +119,9 @@
 }
 
 .ds-iconbutton--disabled-state {
-  background: var(--color-neutral-02) !important;
-  color: var(--color-text-disabled) !important;
-  border-color: var(--color-neutral-02) !important;
-  cursor: not-allowed !important;
+  background: var(--color-neutral-02);
+  color: var(--color-text-disabled);
+  border-color: var(--color-neutral-02);
+  cursor: not-allowed;
   opacity: 0.6;
 }

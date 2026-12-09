@@ -7,6 +7,12 @@
   background: var(--color-bg);
   overflow: hidden;
   width: 300px;
+  transition: box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.ds-card:hover {
+  box-shadow: var(--shadow-md);
+  transform: translateY(-2px);
 }
 
 /* Listing and Stay variants */
@@ -38,6 +44,11 @@
   width: 100%;
   height: 100%;
   object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.ds-card:hover .ds-card__img {
+  transform: scale(1.05);
 }
 
 .ds-card__heart {

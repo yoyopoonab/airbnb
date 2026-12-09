@@ -149,18 +149,15 @@
 }
 
 .ds-button--tertiary:hover:not(:disabled):not(.ds-button--loading) {
-  background-color: var(--color-overlay);
-  opacity: 0.1;
+  background-color: var(--color-neutral-02);
 }
 
 .ds-button--tertiary:active:not(:disabled):not(.ds-button--loading) {
-  background-color: var(--color-overlay);
-  opacity: 0.1;
+  background-color: var(--color-neutral-03);
 }
 
 .ds-button--tertiary:focus-visible {
-  background-color: var(--color-overlay);
-  opacity: 0.1;
+  background-color: var(--color-neutral-02);
   outline: none;
 }
 
@@ -177,9 +174,6 @@
   border-color: transparent;
   cursor: wait;
 }
-
-.ds-button--primary:hover:not(:disabled) { background: var(--color-primary-hover); }
-.ds-button--primary:active:not(:disabled) { background: var(--color-primary-active); }
 
 .ds-button--s { min-height: calc(var(--spacing) * 12); }
 

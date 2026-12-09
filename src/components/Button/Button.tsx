@@ -37,9 +37,9 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
     <button ref={ref} type={type} className={classes} data-testid="ds-button" disabled={disabled || loading} {...rest}>
       {loading ? (
         <svg className="ds-button__loading" width="36" height="8" viewBox="0 0 36 8" fill="none" xmlns="http://www.w3.org/2000/svg">
-          <circle cx="4" cy="4" r="4" fill="#EBEBEB" />
-          <circle cx="18" cy="4" r="4" fill="white" />
-          <circle cx="32" cy="4" r="4" fill="white" />
+          <circle cx="4" cy="4" r="4" fill="currentColor" opacity="0.3" />
+          <circle cx="18" cy="4" r="4" fill="currentColor" opacity="0.6" />
+          <circle cx="32" cy="4" r="4" fill="currentColor" />
         </svg>
       ) : (
         <>
@@ -51,7 +51,7 @@ export const Button = forwardRef<HTMLButtonElement, ButtonProps>(function Button
               </g>
               <defs>
                 <clipPath id="camera-alt-clip">
-                  <rect width="16" height="16" fill="white"/>
+                  <rect width="16" height="16" fill="currentColor"/>
                 </clipPath>
               </defs>
             </svg>

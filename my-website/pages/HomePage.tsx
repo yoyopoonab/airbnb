@@ -525,7 +525,7 @@ export default function HomePage({ onNavigateToListing }: HomePageProps) {
           <div className="carousel-container" ref={stunningRef}>
             <div className="grid-4 carousel-grid">
               {STUNNING_REGIONS.map((region) => (
-                <button key={region.name} type="button" className="destination-card" onClick={onNavigateToListing} style={{ backgroundImage: region.image ? `url(${region.image})` : 'none', backgroundColor: '#eaeaea', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                <button key={region.name} type="button" className="destination-card" onClick={onNavigateToListing} style={{ '--bg-image': region.image ? `url(${region.image})` : 'none', backgroundColor: '#eaeaea' } as React.CSSProperties}>
                   <span className="destination-label">{region.name}</span>
                 </button>
               ))}
@@ -557,7 +557,7 @@ export default function HomePage({ onNavigateToListing }: HomePageProps) {
                 const isFav = Boolean(favorites[stay.id]);
                 return (
                   <article key={stay.id} className="stay-card" onClick={onNavigateToListing} style={{ cursor: "pointer" }}>
-                    <div className="stay-media" style={{ backgroundImage: stay.image ? `url(${stay.image})` : 'none', backgroundColor: '#eaeaea', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                    <div className="stay-media" style={{ '--bg-image': stay.image ? `url(${stay.image})` : 'none', backgroundColor: '#eaeaea' } as React.CSSProperties}>
                       <button
                         type="button"
                         className="heart-btn"
@@ -618,7 +618,7 @@ export default function HomePage({ onNavigateToListing }: HomePageProps) {
                 const isFav = Boolean(favorites[item.id]);
                 return (
                   <article key={item.id} className="stay-card" onClick={onNavigateToListing} style={{ cursor: "pointer" }}>
-                    <div className="experience-media" style={{ backgroundImage: item.image ? `url(${item.image})` : 'none', backgroundColor: '#eaeaea', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                    <div className="experience-media" style={{ '--bg-image': item.image ? `url(${item.image})` : 'none', backgroundColor: '#eaeaea' } as React.CSSProperties}>
                       <button
                         type="button"
                         className="heart-btn"
@@ -707,7 +707,7 @@ export default function HomePage({ onNavigateToListing }: HomePageProps) {
               const isFav = Boolean(favorites[story.id]);
               return (
                 <article key={story.id} className="explore-scroll-card">
-                  <div className="explore-card-media" style={{ backgroundImage: story.image ? `url(${story.image})` : 'none', backgroundColor: '#eaeaea', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                  <div className="explore-card-media" style={{ '--bg-image': story.image ? `url(${story.image})` : 'none', backgroundColor: '#eaeaea' } as React.CSSProperties}>
                     <button
                       type="button"
                       className="heart-btn"
@@ -750,7 +750,7 @@ export default function HomePage({ onNavigateToListing }: HomePageProps) {
           <div className="carousel-container" ref={dreamTripRef}>
             <div className="grid-4 carousel-grid">
               {NEXT_TRIP_DESTINATIONS.map((dest) => (
-                <button key={dest.name} type="button" className="destination-card" onClick={onNavigateToListing} style={{ backgroundImage: dest.image ? `url(${dest.image})` : 'none', backgroundColor: '#eaeaea', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+                <button key={dest.name} type="button" className="destination-card" onClick={onNavigateToListing} style={{ '--bg-image': dest.image ? `url(${dest.image})` : 'none', backgroundColor: '#eaeaea' } as React.CSSProperties}>
                   <span className="destination-label">{dest.name}</span>
                 </button>
               ))}
